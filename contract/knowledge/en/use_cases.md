@@ -23,8 +23,9 @@
 
 - Everyone comments on the page itself instead of a shared document, and each
   comment keeps its element, so nobody has to guess what it was about.
-- On Team and Public addresses the team decides which threads a coding agent
-  may work on by handing them over. See `address_modes`.
+- On Team and Public addresses a coding agent reads every comment, marked with
+  its address mode; handing a thread over adds the team's note on what to do.
+  See `address_modes`.
 
 ## Developers with coding agents
 

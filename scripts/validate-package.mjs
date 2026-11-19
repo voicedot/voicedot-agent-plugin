@@ -5,6 +5,7 @@ import { relative, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 import { generateClaudeAdapter } from './generate-claude-adapter.mjs';
+import { generateSubmission } from './generate-submission.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const pluginSchema = 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json';
@@ -77,10 +78,13 @@ export function assertPublicText(text, label) {
   const path = label.replace(/^archive:/, '');
   const snapshots = snapshotFiles(parse('contract/voicedot-mcp-contract.json'));
   const snapshot = snapshots.find(file => snapshotPath(file.path) === path);
-  if (path === 'contract/voicedot-mcp-contract.json' || snapshot) {
+  // The generated form import quotes runtime tool descriptions (0.5.0: loopback preview addresses for setup_ref).
+  // It is exempt like the contract only while it is byte-identical to its rendering from the verified contract.
+  const generatedSubmission = path === 'chatgpt-app-submission.json' && text.toString('utf8') === generateSubmission({ check: true });
+  if (path === 'contract/voicedot-mcp-contract.json' || snapshot || generatedSubmission) {
     verifyContractIntegrity();
     const source = parse('contract/source.json');
-    if (createHash('sha256').update(text).digest('hex') !== (snapshot?.sha256 || source.sha256)) fail('Contract archive differs from its verified source.');
+    if (!generatedSubmission && createHash('sha256').update(text).digest('hex') !== (snapshot?.sha256 || source.sha256)) fail('Contract archive differs from its verified source.');
     value = value.replaceAll(['local', 'host'].join(''), 'reserved-loopback').replaceAll(['127', '.0.0.1'].join(''), 'reserved-loopback');
   }
   if (boundaryPatterns().some((pattern) => pattern.test(value))) fail(`public boundary scan failed: ${label}`);

@@ -20,8 +20,9 @@
 - **Replies.** A reply the agent sends after the human approved its exact text
   appears in the widget thread at that pin, marked as sent via the agent. It
   is not e-mailed.
-- **Address modes.** From Team and Public addresses the agent works only on
-  threads a person handed over. See `address_modes`.
+- **Address modes.** The agent reads and may change feedback from every
+  address, marked with its mode; a reply on a Public address reaches a visitor
+  of the live site. See `address_modes`.
 - **Full context.** Each thread entry carries its kind and author role, so the
   agent can tell a visitor's request from the team's decision.
 

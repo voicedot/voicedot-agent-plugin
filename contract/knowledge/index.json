@@ -1,5 +1,5 @@
 {
-  "version": "2026-10-20.1",
+  "version": "2026-11-18.3",
   "canonicalLanguage": "en",
   "renderingRules": "State only what these texts say the product does today. Quote a testimonial only with its attribution, never as a guarantee. For plan details link the pricing page; never quote prices, trials, discounts or promotions and never suggest changing the plan.",
   "defaultTopic": "overview",
@@ -74,7 +74,7 @@
     "address_modes": {
       "file": "en/address_modes.md",
       "title": "Address modes",
-      "summary": "Direct, Team or Public: which threads a coding agent sees and may change.",
+      "summary": "Direct, Team or Public: whose feedback a coding agent reads and changes.",
       "links": [
         "ai_workflow"
       ]

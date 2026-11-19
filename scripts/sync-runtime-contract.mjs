@@ -7,6 +7,8 @@ import { pathToFileURL } from 'node:url';
 const root = resolve(import.meta.dirname, '..');
 const contractFile = resolve(root, 'contract/voicedot-mcp-contract.json');
 const sourceFile = resolve(root, 'contract/source.json');
+// 0.5.0 adds get_profile to the 29 tools reviewed for 0.4.0.
+export const REVIEWED_TOOL_COUNT = 30;
 const hash = (bytes) => createHash('sha256').update(bytes).digest('hex');
 export function assertContractMatches(expected, actual) {
   if (!Buffer.from(expected).equals(Buffer.from(actual))) throw new Error('Runtime contract drift: refresh the package from the intended runtime commit, then regenerate and review.');
@@ -23,7 +25,7 @@ export function verifyContractIntegrity() {
   const source = JSON.parse(readFileSync(sourceFile, 'utf8'));
   const contract = JSON.parse(bytes);
   if (hash(bytes) !== source.sha256 || JSON.stringify(contract.guide) !== JSON.stringify(source.guide) || JSON.stringify(contract.knowledge) !== JSON.stringify(source.knowledge)) throw new Error('Contract mirror or provenance digest is stale.');
-  if (contract.tools.length !== 29 || new Set(contract.tools.map(t => t.name)).size !== 29) throw new Error('Expected the reviewed 29-tool contract.');
+  if (contract.tools.length !== REVIEWED_TOOL_COUNT || new Set(contract.tools.map(t => t.name)).size !== REVIEWED_TOOL_COUNT) throw new Error(`Expected the reviewed ${REVIEWED_TOOL_COUNT}-tool contract.`);
   for (const tool of contract.tools) for (const flag of ['readOnlyHint', 'destructiveHint', 'openWorldHint']) {
     if (typeof tool.annotations[flag] !== 'boolean') throw new Error(`Missing annotation: ${tool.name}.${flag}`);
   }

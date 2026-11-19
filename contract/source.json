@@ -1,24 +1,24 @@
 {
   "repository": "https://github.com/piotrsynowiec/voicedot",
-  "commit": "ad658c432d64e812ac1eddfa05f132a8c22dc38d",
+  "commit": "388bf69dc9ee7a0cd1e114e90b0c2b449c7dbd9d",
   "path": "integrations/mcp/contract/voicedot-mcp-contract.json",
-  "sha256": "9f2afbae2f2036b4a70c5e08f8382475169837a7460da3ad93701827f60db438",
+  "sha256": "5bf1ff6c785c6251a516730d7d98b302b7d55a9ade756f212f6bb3000f121166",
   "guide": {
-    "bytes": 16383,
-    "sha256": "1d4a9893bf3284535449045134cf5cd94fe71a389fc8b496c0eb41f6843bad5e",
+    "bytes": 16352,
+    "sha256": "f83ade308be5165b6a6d54aaee8883bcec7c23ea51c1a52a68a459be8ec32dee",
     "uri": "voicedot://guide"
   },
   "knowledge": {
     "files": [
       {
-        "bytes": 1502,
+        "bytes": 2082,
         "path": "integrations/mcp/knowledge/en/address_modes.md",
-        "sha256": "cfded16a01f482b29f8c6f3eca7aa8fbc9644356bebd0ad864e4b01ddeba329c"
+        "sha256": "70204488460733b4af0bae0ea65df0e7912e49b81d8abce9e7dab114586a9d17"
       },
       {
-        "bytes": 1669,
+        "bytes": 1732,
         "path": "integrations/mcp/knowledge/en/agent_workflow.md",
-        "sha256": "2cbe5d024669637d1249436eda557510b90cfee58dccc3780e55715085052671"
+        "sha256": "26df2e0b950c1159249701afd769becba419c94e198cc3205a5f353902be8ae4"
       },
       {
         "bytes": 1831,
@@ -51,9 +51,9 @@
         "sha256": "f96fcf5ba39194c677522e91b83be88c3c2a6738b9838f6447d43b749cfdb741"
       },
       {
-        "bytes": 1711,
+        "bytes": 1757,
         "path": "integrations/mcp/knowledge/en/use_cases.md",
-        "sha256": "7ecb6d7fa0f6348fcfbe8f7e6284d568c0f87181efa1b7ae271a92d6fda11a64"
+        "sha256": "762bbaa7716b952b259721cbdb2d42b5e5ebd78385b719d9cebbbeb2383d35f9"
       },
       {
         "bytes": 1612,
@@ -61,12 +61,12 @@
         "sha256": "75c4dbae185fde8e2c053d090ac72d672d73c8bb9feed4f59cea2dca33efc7ae"
       },
       {
-        "bytes": 5889,
+        "bytes": 5888,
         "path": "integrations/mcp/knowledge/index.json",
-        "sha256": "2abca82a3a8db682b298c27bedb2f1eb543120e03f58b0f6a359fd08260f77e7"
+        "sha256": "59408b2df25e4a0da37f654c9125342e103bee983210f9b3f5e5a55ef248b79e"
       }
     ],
-    "sha256": "4d1fc6950ab4065af82901e0cfa0668da1d42943a347146c9777cb8b62b0e283",
+    "sha256": "08ac57047137efc64ee70b2c890b5b2eb42b03ddf2ecab2946bd3ad903e97893",
     "topics": [
       "overview",
       "how_it_works",
@@ -79,6 +79,6 @@
       "setup",
       "glossary"
     ],
-    "version": "2026-10-20.1"
+    "version": "2026-11-18.3"
   }
 }
