@@ -15,16 +15,22 @@ Maintained by **Good Sheet Sp z o.o.**, the company behind Voicedot.
 | Agent-assisted account setup | [Agent setup](https://voicedot.ai/en/docs/agents) |
 | Support | [Contact Voicedot](https://voicedot.ai/en/support) |
 
-**Version 0.4.0 is a source candidate for marketplace submission.** This public
-repository and its ZIP are available for inspection; they do not imply an
-approved or published marketplace listing.
+**Version 0.5.0 is a draft source candidate for the next marketplace
+submission.** It follows the MCP behavior in which a connection reads feedback
+from every active address. This public repository and its ZIP are available for
+inspection; they do not imply an approved or published marketplace listing.
 
 ## What the plugin does
 
 - Find projects available to the person's current connection and read feedback
   with its pin, page context, conversation history and team notes.
-- Read conversations handed over to an agent. Private addresses, Team handovers
-  and Public handovers follow the connection's current visibility rules.
+- Read feedback from every active address of the authorized projects. Each
+  item identifies its source: a working preview (Direct), the team or a client
+  (Team) or a visitor of the live site (Public). A team handover adds the
+  team's instructions to a conversation. Author labels can include a partially
+  masked email address.
+- Reads that return feedback text record which messages they returned, so
+  Voicedot can show the person that their AI has read a note.
 - Create projects or add exact website addresses when explicitly requested and
   permitted by the account, plan and separately granted setup permissions.
 - Return the widget snippet and verify a fresh backend ping from the exact
@@ -32,6 +38,9 @@ approved or published marketplace listing.
 - Close page pins, resolve discussions, or send replies with the relevant write
   permissions. Replies, review rounds and bulk resolutions use an exact preview
   and a separate confirmation. A reply retry returns the original result.
+- A reply to a visitor on a Public address is only drafted by the agent. The
+  person reviews the recipient and exact text in the Voicedot panel and clicks
+  Send; that click sends the reply once.
 - Prepare review rounds so a person can check a deployed change on the page.
 
 The full public tool contract is in
@@ -75,7 +84,7 @@ default branch is `review`; `main` is the locked original website baseline.
 The browser fixtures at
 [Harbor Notes](https://app.voicedot.ai/reviewer/demo/harbor-notes/) and
 [Fieldwork Notes](https://app.voicedot.ai/reviewer/demo/fieldwork-notes/) are
-separate pages for conversation and handover cases. The editable coding demo is
+separate pages for conversation and Team-address cases. The editable coding demo is
 **review.voicedot.ai**. A comment on one page must not be substituted for a
 comment on another.
 

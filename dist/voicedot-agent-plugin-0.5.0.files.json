@@ -1,0 +1,155 @@
+{
+  "package": "voicedot-agent-plugin-0.5.0",
+  "files": [
+    {
+      "path": ".codex-plugin/plugin.json",
+      "bytes": 9585,
+      "sha256": "c676f1889c77dab0394f9709e86c7f9572044630042335120b9ff6d2d6a4bbfe"
+    },
+    {
+      "path": ".mcp.json",
+      "bytes": 318,
+      "sha256": "eee82f727bc5945c600871f5822a2e01742ae0172702a694b69c95b4abeb9b61"
+    },
+    {
+      "path": "adapters/claude-code/.claude-plugin/plugin.json",
+      "bytes": 265,
+      "sha256": "5133421d3629dbae8b47a6bb70b9b86ea2c869eedbdb949c852e8dd47163e14d"
+    },
+    {
+      "path": "adapters/claude-code/.mcp.json",
+      "bytes": 115,
+      "sha256": "3e40dc21b6012ebdee434c8d3dec99cb591b5f0fe7474f1543c74619f34335ee"
+    },
+    {
+      "path": "adapters/claude-code/skills/review-voicedot-feedback/references/markdown-contract.md",
+      "bytes": 590,
+      "sha256": "d29e7ff350d28a88c524fcc9bdccc2bd20d01d8994af1df2301bccff66a6e606"
+    },
+    {
+      "path": "adapters/claude-code/skills/review-voicedot-feedback/references/tool-and-workflow-reference.md",
+      "bytes": 3561,
+      "sha256": "1979c67a4db7266d2977b77df2ab28b1e782c9eee7897f790b77ca1c70dc5327"
+    },
+    {
+      "path": "adapters/claude-code/skills/review-voicedot-feedback/SKILL.md",
+      "bytes": 11266,
+      "sha256": "7aafdece7b6630c6e4b37ff124f3fa19442b3369d3c4ebcdfc493b1550386b27"
+    },
+    {
+      "path": "assets/icon.png",
+      "bytes": 20566,
+      "sha256": "394e66a4fdaadec8465e4fc432e6f79aebd7a4cd9e3202c209a58bda30e89852"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 3499,
+      "sha256": "9cdc9709559fe9eca4d595db08add2c70695461277050cad5574e2faa46e43e8"
+    },
+    {
+      "path": "contract/agent-guide.md",
+      "bytes": 16352,
+      "sha256": "f83ade308be5165b6a6d54aaee8883bcec7c23ea51c1a52a68a459be8ec32dee"
+    },
+    {
+      "path": "contract/knowledge/en/address_modes.md",
+      "bytes": 2082,
+      "sha256": "70204488460733b4af0bae0ea65df0e7912e49b81d8abce9e7dab114586a9d17"
+    },
+    {
+      "path": "contract/knowledge/en/agent_workflow.md",
+      "bytes": 1732,
+      "sha256": "26df2e0b950c1159249701afd769becba419c94e198cc3205a5f353902be8ae4"
+    },
+    {
+      "path": "contract/knowledge/en/how_it_works.md",
+      "bytes": 1831,
+      "sha256": "fd019a1750e0dd80801d03fac81fc8fa8cd45b18f5f342334dd54a2d42c0d37d"
+    },
+    {
+      "path": "contract/knowledge/en/overview.md",
+      "bytes": 1549,
+      "sha256": "5860ae6ce1c46c7fcdd3d8e3cd2d7b8c459c2aa266de7f6ca3a99aa01a3ff95b"
+    },
+    {
+      "path": "contract/knowledge/en/plans.md",
+      "bytes": 2371,
+      "sha256": "b1a2fab71853199bfd74f2738b297e96a005bae4af18ac9ba72d8f2d28e2cc9b"
+    },
+    {
+      "path": "contract/knowledge/en/privacy.md",
+      "bytes": 1370,
+      "sha256": "afd5acdb120cc29eddf10eb4d28e61b53b4bb646804f2be343f1b8a3df428e40"
+    },
+    {
+      "path": "contract/knowledge/en/review_rounds.md",
+      "bytes": 1714,
+      "sha256": "b464c69008e34a58b7cc54fd03dde0b0b471130e34cd86e597bfadd7ab4b5678"
+    },
+    {
+      "path": "contract/knowledge/en/setup.md",
+      "bytes": 2986,
+      "sha256": "f96fcf5ba39194c677522e91b83be88c3c2a6738b9838f6447d43b749cfdb741"
+    },
+    {
+      "path": "contract/knowledge/en/use_cases.md",
+      "bytes": 1757,
+      "sha256": "762bbaa7716b952b259721cbdb2d42b5e5ebd78385b719d9cebbbeb2383d35f9"
+    },
+    {
+      "path": "contract/knowledge/glossary-pl.md",
+      "bytes": 1612,
+      "sha256": "75c4dbae185fde8e2c053d090ac72d672d73c8bb9feed4f59cea2dca33efc7ae"
+    },
+    {
+      "path": "contract/knowledge/index.json",
+      "bytes": 5888,
+      "sha256": "59408b2df25e4a0da37f654c9125342e103bee983210f9b3f5e5a55ef248b79e"
+    },
+    {
+      "path": "contract/source.json",
+      "bytes": 2843,
+      "sha256": "f97e69726556ada1b8fd1835b2264109cd61857adda705c9803b3a71d9e117d6"
+    },
+    {
+      "path": "contract/voicedot-mcp-contract.json",
+      "bytes": 93817,
+      "sha256": "5bf1ff6c785c6251a516730d7d98b302b7d55a9ade756f212f6bb3000f121166"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1065,
+      "sha256": "ea21334798ed9a1cb7a245d80b68c06abe76ad2a4d7ab812ed7b0750cdba7333"
+    },
+    {
+      "path": "mcp.json",
+      "bytes": 390,
+      "sha256": "143e692276b826e8bdd3c9975343c0b19f475a52882e89097321a28835e8839b"
+    },
+    {
+      "path": "plugin.json",
+      "bytes": 9712,
+      "sha256": "ea1c1c90ae1a0425f349f929e132ac436a954a11f0a29009698cd7df1899c355"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7780,
+      "sha256": "2b618b493459be05a12695864d7d9b43663eda4782b5f04fee02bb7d3e8dd443"
+    },
+    {
+      "path": "skills/review-voicedot-feedback/references/markdown-contract.md",
+      "bytes": 590,
+      "sha256": "d29e7ff350d28a88c524fcc9bdccc2bd20d01d8994af1df2301bccff66a6e606"
+    },
+    {
+      "path": "skills/review-voicedot-feedback/references/tool-and-workflow-reference.md",
+      "bytes": 3561,
+      "sha256": "1979c67a4db7266d2977b77df2ab28b1e782c9eee7897f790b77ca1c70dc5327"
+    },
+    {
+      "path": "skills/review-voicedot-feedback/SKILL.md",
+      "bytes": 11266,
+      "sha256": "7aafdece7b6630c6e4b37ff124f3fa19442b3369d3c4ebcdfc493b1550386b27"
+    }
+  ]
+}

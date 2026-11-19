@@ -1,5 +1,9 @@
 # OpenAI submission materials — 0.4.0
 
+> **0.5.0 draft (19 November 2026, not submitted):** listing, review case 4 and
+> skills follow runtime `388bf69d`; see `../CHANGELOG.md` and
+> `acceptance-0.5.0.md`. The 0.4.0 record below stays as history.
+
 **Status on 2026-11-01: submitted to OpenAI, In review, not published.**
 The verified package snapshot, hashes, final website link and test limitations
 are recorded in [the submission report](reports/2026-11-01-openai-0.4.0.md).

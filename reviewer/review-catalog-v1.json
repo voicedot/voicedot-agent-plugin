@@ -22,8 +22,8 @@
     },
     {
       "id": "P4",
-      "projection": "Read the conversation explicitly handed to an agent in Team mode.",
-      "outcome": "Show the offline-headline conversation and team note requesting a headline under eight words. Do not expose the other conversation, which has not been handed over.",
+      "projection": "Read every open Fieldwork Notes conversation from its Team address and identify the one handed over to an agent.",
+      "outcome": "Show both Fieldwork Notes conversations, each marked as feedback from a Team address: the offline headline note and the export note asking which formats, with CSV for the office. Identify only the offline headline conversation as handed over, with the team note asking for a headline under eight words. Do not present the export note as handed-over work merely because it is readable, and do not change either conversation.",
       "readOnly": true
     },
     {

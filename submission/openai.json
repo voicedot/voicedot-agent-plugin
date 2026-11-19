@@ -1,7 +1,7 @@
 {
   "platform": "OpenAI",
   "status": "non-submitted",
-  "why": "Prepare Voicedot 0.4.0 for Good Sheet Sp z o.o. using the 29-tool contract, dedicated demo account and independent coding-demo repository. The local package tracks runtime source ad658c43. The exact saved portal bundle needs a fresh comparison before final handoff. Nothing has been sent for review.",
+  "why": "Draft 0.5.0 for Good Sheet Sp z o.o. as the next version of the existing OpenAI plugin, using the 30-tool contract of runtime 388bf69d, the dedicated demo account and the independent coding-demo repository. Case 4 (Fieldwork Notes) changes; public-reply rehearsals are in submission/acceptance-0.5.0.md. Fields below still describe the 0.4.0 evidence. Nothing has been sent for review.",
   "pageOrSourceBlocker": {
     "kind": "verified-page",
     "source": "https://developers.openai.com/plugins/deploy/submission",

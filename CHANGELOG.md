@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.0 - 2026-11-19 (draft, not submitted)
+
+- Mirror the 30-tool MCP contract of runtime revision `388bf69d`: adds the read-only `get_profile` and optional `setup_ref` on `get_next_steps` and `add_project_address`; existing tools, scopes and annotations stay compatible with 0.4.0.
+- A connection now reads feedback from every active address of its authorized projects, each item marked with `addressMode` (`direct`, `team`, `public`). Remove the promise that Team and Public addresses expose only handed-over conversations; a handover adds the team's note.
+- Replies to a visitor on a Public address: the agent drafts, the person reviews the recipient and exact text in the Voicedot panel and clicks Send, which sends once. `send_thread_reply` reports `awaiting_approval` or `sent` there.
+- State that reads returning feedback text record which messages they returned, so Voicedot can show that the AI read a note (wording depends on the runtime tool descriptions of worker M4).
+- Replace review case 4 (Fieldwork Notes): both Team conversations are readable, only the offline headline one is handed over. Add owner-run functional rehearsals for public feedback and panel-approved replies in `submission/acceptance-0.5.0.md`.
+- Listing: capability "Read feedback marked by its source" and a new third starter prompt.
+
 ## 0.4.0 - 2026-10-29 (submission candidate)
 
 - Publish the prepared 0.4.0 source under the Voicedot GitHub organization; marketplace submission remains pending.
