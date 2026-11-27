@@ -34,7 +34,7 @@ imply a submitted, approved or published marketplace listing.
   sentence, in a client with MCP tasks or with the Voicedot program. Without
   those tools the agent reads on request and never builds its own polling loop.
 - Find projects available to the person's current connection and read feedback
-  with its pin, page context, conversation history and team notes. Each item
+  from every active address with its pin, page context, conversation history and team notes. Each item
   identifies its source: a working preview (Direct), the team or a client
   (Team) or a visitor of the live site (Public). A team handover adds the
   team's instructions to a conversation. Author labels can include a partially

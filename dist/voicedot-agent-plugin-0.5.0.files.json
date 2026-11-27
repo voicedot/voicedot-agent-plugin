@@ -3,8 +3,8 @@
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
-      "bytes": 10167,
-      "sha256": "29be8476a3c20ad601a6dbfaf37cc25c33bc5488f790a53abc451ca21c99b1f8"
+      "bytes": 10193,
+      "sha256": "dab934f23161eca1e2dab361f5f6abc0b683d023ad832062a431d8bd2777ec48"
     },
     {
       "path": ".mcp.json",
@@ -33,8 +33,8 @@
     },
     {
       "path": "adapters/claude-code/README.md",
-      "bytes": 6811,
-      "sha256": "6bc8e28113aed8e3b20dc461ba1c02bba1fcc4adc25a983b4b8bcdb81660d0e1"
+      "bytes": 6950,
+      "sha256": "7191dc00e6f6c34346bc3202193f88c127b5c58b052b1ce37191ffc79a258d6e"
     },
     {
       "path": "adapters/claude-code/skills/add-to-project/SKILL.md",
@@ -58,8 +58,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 5005,
-      "sha256": "bbc045a5add82115d76e20c35ea04d1afccc2cb0be7884c3e73d6e17c3e828e7"
+      "bytes": 5186,
+      "sha256": "f104f20811743095c69e0425816c962880f2d631bfbea1f74c4723560d342bbb"
     },
     {
       "path": "contract/agent-guide.md",
@@ -148,13 +148,13 @@
     },
     {
       "path": "plugin.json",
-      "bytes": 10294,
-      "sha256": "a3d217b228bb5c91fe3c446ea4d8901d0466f67bc2db41ef82a7b1d5ab5f604e"
+      "bytes": 10320,
+      "sha256": "00d5068595185ee54adfe5421a88a10c2ac9b9229f0dd21c020101932b75b1e4"
     },
     {
       "path": "README.md",
-      "bytes": 9183,
-      "sha256": "16e9187022f40bed53486d77c9e9f9ece8eff4316f50487fe47b734371227065"
+      "bytes": 9209,
+      "sha256": "c1885d8527ffe26b31673b2ba1081a2aca7baab7885cf52a12c41fc3f1d90592"
     },
     {
       "path": "skills/add-to-project/SKILL.md",

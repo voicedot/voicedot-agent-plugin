@@ -39,7 +39,9 @@ Three skills, copied byte for byte from the Voicedot MCP server's own skills:
 `fix-from-feedback` (analysis, waiting, fixing on request, closing a pin, a
 confirmed reply) and `review-round` (a checklist for people to check fixes).
 
-Analysis is the default: the agent reads feedback when you ask and gives a
+Analysis is the default: the agent reads feedback from every active address of
+your authorized projects when you ask, each item marked as a working preview,
+your team or client, or a live-site visitor, and gives a
 numbered proposal; it changes code only for the items you name. Waiting for new
 notes, or fixing them as they arrive, runs only in a work session you start in a
 plain sentence, in a client with MCP tasks or with the Voicedot program; a new
