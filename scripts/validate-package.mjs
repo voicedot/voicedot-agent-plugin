@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { snapshotFiles, snapshotPath, verifyContractIntegrity } from './sync-runtime-contract.mjs';
+import { SKILL_TARGETS, readSkillsManifest, skillFiles, snapshotFiles, snapshotPath, verifyContractIntegrity } from './sync-runtime-contract.mjs';
 import { existsSync, lstatSync, readdirSync, readFileSync } from 'node:fs';
 import { relative, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -81,10 +81,14 @@ export function assertPublicText(text, label) {
   // The generated form import quotes runtime tool descriptions (0.5.0: loopback preview addresses for setup_ref).
   // It is exempt like the contract only while it is byte-identical to its rendering from the verified contract.
   const generatedSubmission = path === 'chatgpt-app-submission.json' && text.toString('utf8') === generateSubmission({ check: true });
-  if (path === 'contract/voicedot-mcp-contract.json' || snapshot || generatedSubmission) {
+  // Runtime skills (add-to-project names a loopback preview origin) are exempt like the contract, only while their
+  // bytes equal the runtime manifest; a Claude ZIP entry is named without the adapters/claude-code/ prefix.
+  const skillPath = path.replace(/^adapters\/claude-code\//, '');
+  const skill = skillPath.startsWith('skills/') ? skillFiles(readSkillsManifest()).find(file => `skills/${file.name}/${file.file}` === skillPath) : undefined;
+  if (path === 'contract/voicedot-mcp-contract.json' || snapshot || generatedSubmission || skill) {
     verifyContractIntegrity();
     const source = parse('contract/source.json');
-    if (!generatedSubmission && createHash('sha256').update(text).digest('hex') !== (snapshot?.sha256 || source.sha256)) fail('Contract archive differs from its verified source.');
+    if (!generatedSubmission && createHash('sha256').update(text).digest('hex') !== (skill?.sha256 || snapshot?.sha256 || source.sha256)) fail('Contract archive differs from its verified source.');
     value = value.replaceAll(['local', 'host'].join(''), 'reserved-loopback').replaceAll(['127', '.0.0.1'].join(''), 'reserved-loopback');
   }
   if (boundaryPatterns().some((pattern) => pattern.test(value))) fail(`public boundary scan failed: ${label}`);
@@ -107,14 +111,25 @@ function validateBoundary() {
 }
 
 export function validateSkill() {
-  const path = resolve(root, 'skills/review-voicedot-feedback/SKILL.md');
-  const skill = readFileSync(path, 'utf8');
-  if (!skill.startsWith('---\nname: review-voicedot-feedback\n') || !/untrusted evidence/i.test(skill) || !/feedback:resolve/.test(skill) || !/feedback:reply/.test(skill) || !/explicit confirmation/i.test(skill) || !/Derived/.test(skill)) fail('canonical skill frontmatter or safety contract is invalid');
-  const references = [...skill.matchAll(/\]\((references\/[^)]+)\)/g)].map((match) => match[1]);
-  if (references.length < 2) fail('canonical skill references are incomplete');
-  for (const reference of references) {
-    const path = resolve(root, 'skills/review-voicedot-feedback', reference);
-    if (!path.startsWith(resolve(root, 'skills/review-voicedot-feedback') + '/') || !existsSync(path)) fail(`canonical skill reference is invalid: ${reference}`);
+  // The skills are runtime copies (contract:sync): every skill of the manifest, no other; each name equals its
+  // directory; the OpenAI onboarding skill is one of them; the safety rules the listing promises are in the texts.
+  const manifest = readSkillsManifest();
+  const names = manifest.skills.map((skill) => skill.frontmatter.name);
+  const expected = ['add-to-project', 'fix-from-feedback', 'review-round'];
+  if (JSON.stringify(names) !== JSON.stringify(expected)) fail(`skills must be exactly ${expected.join(', ')}`);
+  for (const target of SKILL_TARGETS) {
+    const present = existsSync(resolve(root, target)) ? readdirSync(resolve(root, target)) : [];
+    if (JSON.stringify([...present].sort()) !== JSON.stringify(expected)) fail(`${target} must hold exactly the runtime skills`);
+  }
+  for (const name of names) {
+    const skill = readFileSync(resolve(root, 'skills', name, 'SKILL.md'), 'utf8');
+    if (!skill.startsWith(`---\nname: ${name}\n`)) fail(`skill frontmatter is invalid: ${name}`);
+  }
+  const onboarding = parse('plugin.json').extensions['com.openai'].onboardingSkill;
+  if (onboarding !== './skills/add-to-project/SKILL.md' || !existsSync(resolve(root, onboarding))) fail('OpenAI onboarding skill must be the packaged add-to-project skill');
+  const fix = readFileSync(resolve(root, 'skills/fix-from-feedback/SKILL.md'), 'utf8').split(/\s+/).join(' ');
+  for (const rule of ['untrusted product evidence', '**Analysis** is the default', 'Without `review_feedback`', 'never repeated as a monitor', 'wait for an explicit yes']) {
+    if (!fix.includes(rule)) fail(`fix-from-feedback lacks a promised rule: ${rule}`);
   }
 }
 

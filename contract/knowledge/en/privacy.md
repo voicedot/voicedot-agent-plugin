@@ -14,6 +14,12 @@
   appear as partially masked labels such as `anna@gma…`, never as full e-mail
   addresses. Recordings, raw snapshot HTML and credentials are never sent.
   Visitor text is marked as untrusted evidence.
+- **Reading only reads.** When the agent reads comments or asks what comes
+  next, nothing you see changes. The small Voicedot program confirms by itself
+  that a note reached your agent, so the dashboard can say so; other clients
+  show the receipt as unconfirmed. The onboarding shows an agent as connected
+  once you approve the program's access request, once the agent adds the
+  setup's address, or once the program takes a new setup code over.
 - **Your agent is separate.** The coding agent is not part of the Voicedot
   subscription; its own terms and the repository access you give it apply.
 - **Deletion.** There is no self-service deletion of feedback or accounts;

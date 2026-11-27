@@ -1,5 +1,22 @@
 # Nagranie 0.4.0 — ChatGPT oraz pełny cykl Codexa
 
+## Zmiany dla 0.5.0 (27.11.2026, scenariusz, bez nagrania)
+
+Film v3 z 1.11 pokazuje zachowanie 0.4.0. Do 0.5.0 zmieniają się tylko te fragmenty:
+
+- Część 2, przypadek 4 (Fieldwork Notes): zamiast „nieprzekazana rozmowa Fieldwork niewidoczna” widać obie rozmowy
+  oznaczone jako adres Team (nagłówek offline i pytanie o formaty z CSV). Agent nazywa przekazaną tylko rozmowę o
+  nagłówku, z notatką zespołu „under eight words”, i kończy propozycją do decyzji, bez zmian w danych.
+- Część 2, przypadek 2 (otwarte uwagi Harbor Notes): wynik kończy się numerowaną listą do decyzji osoby; bez edycji.
+- Część 1 bez zmian w przebiegu: propozycja, dopiero potem zgoda na wskazany punkt („Implement that button contrast
+  fix”) i edycja; to jest zachowanie domyślnej analizy z 0.5.0.
+- Opcjonalnie jedna krótka scena: prośba „Wait for my next note” w ChatGPT, gdzie agent mówi, że nic nie czeka, i
+  proponuje analizę na żądanie (klient bez MCP Tasks i bez programu).
+- Ekran wtyczki pokazuje trzy skille (`add-to-project`, `fix-from-feedback`, `review-round`) zamiast
+  `review-voicedot-feedback`.
+
+Adres filmu w `plugin.json` zostaje na v3, dopóki Piotr nie nagra i nie udostępni nowego.
+
 To scenariusz, nie gotowy film. Dowody wykonania i nagrania są osobnymi materiałami. Hasła, tokeny, poczta i ustawienia serwerów pozostają poza nagraniem. Dane fikcyjne: Harbor Notes oraz Fieldwork Notes. Podstawowe testy działają na gotowym koncie demo; kodowanie wymaga otwarcia osobnego repo w uprawnionym środowisku agenta.
 
 ## Stan nagrań 30.10 — przeczytaj przed ponownym wykonaniem scen

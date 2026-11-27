@@ -17,6 +17,14 @@
   human → ship them → with the human's yes, resolve and reply → a review
   round when the human wants the fixes checked → fix only what the team marked
   Needs fix.
+- **Two modes.** Analysis is the default: nothing waits for notes; on
+  request the agent reads a range of notes, proposes, and changes code only
+  for the items the person names. Automatic fixing runs only in a work session
+  the person starts in a plain sentence: one project, one exact address and
+  the preview session it opens, a batch every 10 minutes for 60 minutes by
+  default. Other visitors' notes on the same project or address never join it.
+  Fixing never publishes; "stop" ends it. A new project, folder or
+  conversation starts in analysis again.
 - **Replies.** A reply the agent sends after the human approved its exact text
   appears in the widget thread at that pin, marked as sent via the agent. It
   is not e-mailed.

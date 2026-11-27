@@ -1,0 +1,18 @@
+{
+  "name": "voicedot",
+  "owner": {
+    "name": "Good Sheet Sp z o.o.",
+    "url": "https://voicedot.ai/en"
+  },
+  "metadata": {
+    "description": "Voicedot website feedback for Claude Code: the remote Voicedot MCP server with OAuth and three skills."
+  },
+  "plugins": [
+    {
+      "name": "voicedot",
+      "source": "./adapters/claude-code",
+      "description": "Add Voicedot to an authorized website, analyze page feedback on request, fix only the items you name, reply with confirmation, and prepare human review rounds.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import { renderCompatibility } from '../scripts/generate-openai-compat.mjs';
@@ -37,7 +37,7 @@ test('archive, inventory, and digest are reproducible and use a stable safe file
   assert.deepEqual(inventory.files.map((file) => file.path), [...inventory.files.map((file) => file.path)].sort((left, right) => left.localeCompare(right)));
   assert.ok(inventory.files.every((file) => !file.path.includes('..') && !file.path.startsWith('/') && file.path !== 'AGENTS.md'));
   assert.ok(inventory.files.every((file) => !['scripts/', 'tests/', 'reviewer/', '.github/', 'node_modules/', 'dist/'].some((prefix) => file.path.startsWith(prefix))));
-  for (const required of ['plugin.json', 'mcp.json', '.codex-plugin/plugin.json', '.mcp.json', 'assets/icon.png', 'skills/review-voicedot-feedback/SKILL.md']) {
+  for (const required of ['plugin.json', 'mcp.json', '.codex-plugin/plugin.json', '.mcp.json', 'assets/icon.png', 'skills/add-to-project/SKILL.md', 'skills/fix-from-feedback/SKILL.md', 'skills/review-round/SKILL.md', 'contract/skills/manifest.json', 'adapters/claude-code/skills/review-round/SKILL.md']) {
     assert.ok(inventory.files.some((file) => file.path === required), `missing required upload file: ${required}`);
   }
   assert.match(first.digest, new RegExp(`^[a-f0-9]{64}  voicedot-agent-plugin-${json('plugin.json').version.replaceAll('.', '\\.')}\\.tar\\.gz\\n$`));
@@ -76,7 +76,7 @@ test('Claude adapter is a byte-for-byte generated projection of canonical metada
   const expected = generateClaudeAdapter({ check: true });
   assert.deepEqual(renderClaudeAdapter(plugin, mcp).mcp, json('adapters/claude-code/.mcp.json'));
   for (const [path, content] of expected.files) {
-    assert.equal(readFileSync(resolve(root, 'adapters/claude-code', path), 'utf8'), content);
+    assert.deepEqual(readFileSync(resolve(root, 'adapters/claude-code', path)), Buffer.from(content));
   }
 });
 
@@ -88,11 +88,14 @@ test('invalid portable schema, transport, secret headers, and unknown fields are
   assert.throws(() => validateMcp({ ...mcp, mcpServers: { voicedot: { ...mcp.mcpServers.voicedot, headers: { Authorization: 'Bearer token' } } } }), /must not contain headers/);
 });
 
-test('canonical skill is the sole hand-edited review workflow source', () => {
-  const skill = readFileSync(resolve(root, 'skills/review-voicedot-feedback/SKILL.md'), 'utf8');
-  assert.match(skill, /^---\nname: review-voicedot-feedback\n/m);
-  assert.match(skill, /untrusted evidence/i);
-  assert.match(skill, /feedback:resolve/);
-  assert.match(skill, /feedback:reply/);
+test('the three runtime skills replace the old review skill in both trees', () => {
+  for (const tree of ['skills', 'adapters/claude-code/skills']) {
+    assert.ok(!existsSync(resolve(root, tree, 'review-voicedot-feedback')), `${tree} still has review-voicedot-feedback`);
+    for (const name of ['add-to-project', 'fix-from-feedback', 'review-round']) {
+      assert.match(readFileSync(resolve(root, tree, name, 'SKILL.md'), 'utf8'), new RegExp(`^---\\nname: ${name}\\n`));
+    }
+  }
+  assert.equal(json('plugin.json').extensions['com.openai'].onboardingSkill, './skills/add-to-project/SKILL.md');
+  assert.equal(json('.codex-plugin/plugin.json').extensions['com.openai'].onboardingSkill, './skills/add-to-project/SKILL.md');
   validatePackage();
 });

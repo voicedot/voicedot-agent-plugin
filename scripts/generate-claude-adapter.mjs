@@ -4,7 +4,8 @@ import { pathToFileURL } from 'node:url';
 
 const root = resolve(import.meta.dirname, '..');
 const adapterRoot = resolve(root, 'adapters/claude-code');
-const canonicalSkill = resolve(root, 'skills/review-voicedot-feedback');
+// The skills are the runtime copies written by contract:sync (skills/<name>/), never edited here.
+const skillsRoot = resolve(root, 'skills');
 const readJson = (path) => JSON.parse(readFileSync(resolve(root, path), 'utf8'));
 const json = (value) => `${JSON.stringify(value, null, 2)}\n`;
 
@@ -14,9 +15,19 @@ export function renderClaudeAdapter(plugin, mcp) {
   return {
     manifest: {
       name: plugin.name,
+      displayName: plugin.extensions['com.openai'].interface.displayName,
       version: plugin.version,
       description: plugin.description,
-      author: { name: plugin.author.name }
+      author: { ...plugin.author },
+      homepage: plugin.homepage,
+      repository: plugin.repository,
+      license: plugin.license,
+      keywords: plugin.keywords,
+      icon: './assets/icon.png',
+      documentationUrl: 'https://voicedot.ai/en/docs/mcp',
+      supportUrl: plugin.extensions['com.openai'].interface.supportURL,
+      privacyPolicyUrl: plugin.extensions['com.openai'].interface.privacyPolicyURL,
+      termsOfServiceUrl: plugin.extensions['com.openai'].interface.termsOfServiceURL
     },
     mcp: { mcpServers: { voicedot: { type: 'http', url: server.url } } }
   };
@@ -35,7 +46,12 @@ export function generatedAdapter() {
     files: new Map([
       ['.claude-plugin/plugin.json', json(output.manifest)],
       ['.mcp.json', json(output.mcp)],
-      ...listFiles(canonicalSkill).map((path) => [relative(canonicalSkill, path).replace(/^/, 'skills/review-voicedot-feedback/'), readFileSync(path, 'utf8')])
+      ['README.md', readFileSync(resolve(root, 'scripts/templates/claude-code-README.md'), 'utf8')
+        .replaceAll('{{VERSION}}', output.manifest.version)
+        .replaceAll('{{MCP_URL}}', output.mcp.mcpServers.voicedot.url)],
+      ['LICENSE', readFileSync(resolve(root, 'LICENSE'), 'utf8')],
+      ['assets/icon.png', readFileSync(resolve(root, 'assets/icon.png'))],
+      ...listFiles(skillsRoot).sort().map((path) => [`skills/${relative(skillsRoot, path).split('\\').join('/')}`, readFileSync(path)])
     ])
   };
 }
@@ -44,8 +60,8 @@ export function generateClaudeAdapter({ check = false } = {}) {
   const output = generatedAdapter();
   if (check) {
     if (!existsSync(adapterRoot)) throw new Error('Claude adapter is missing; run npm run generate.');
-    const actual = new Map(listFiles(adapterRoot).map((path) => [relative(adapterRoot, path), readFileSync(path, 'utf8')]));
-    if (actual.size !== output.files.size || [...output.files].some(([path, content]) => actual.get(path) !== content)) throw new Error('Claude adapter is stale or hand-maintained; run npm run generate.');
+    const actual = new Map(listFiles(adapterRoot).map((path) => [relative(adapterRoot, path), readFileSync(path)]));
+    if (actual.size !== output.files.size || [...output.files].some(([path, content]) => !actual.get(path)?.equals(Buffer.from(content)))) throw new Error('Claude adapter is stale or hand-maintained; run npm run generate.');
   } else {
     rmSync(adapterRoot, { recursive: true, force: true });
     mkdirSync(adapterRoot, { recursive: true });

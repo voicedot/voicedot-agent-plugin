@@ -1,11 +1,12 @@
 {
   "repository": "https://github.com/piotrsynowiec/voicedot",
-  "commit": "388bf69dc9ee7a0cd1e114e90b0c2b449c7dbd9d",
+  "commit": "ce7d1dd8d4773a9eace7d2c788557ea01b43c9bb",
   "path": "integrations/mcp/contract/voicedot-mcp-contract.json",
-  "sha256": "5bf1ff6c785c6251a516730d7d98b302b7d55a9ade756f212f6bb3000f121166",
+  "sha256": "ceb4b4b0d61a89661a42cdf606b9ca9f47b5fc859b120b0908fd32d4ac42d59a",
+  "toolCount": 30,
   "guide": {
-    "bytes": 16352,
-    "sha256": "f83ade308be5165b6a6d54aaee8883bcec7c23ea51c1a52a68a459be8ec32dee",
+    "bytes": 16358,
+    "sha256": "89e2fde0ea6c55aab59d0da31ded1cdf13d5538579eb15776b11a6f5c3cc82e5",
     "uri": "voicedot://guide"
   },
   "knowledge": {
@@ -16,14 +17,14 @@
         "sha256": "70204488460733b4af0bae0ea65df0e7912e49b81d8abce9e7dab114586a9d17"
       },
       {
-        "bytes": 1732,
+        "bytes": 2295,
         "path": "integrations/mcp/knowledge/en/agent_workflow.md",
-        "sha256": "26df2e0b950c1159249701afd769becba419c94e198cc3205a5f353902be8ae4"
+        "sha256": "96e3ed1ce27b532921db7ba44efc0e86a387ebfe57ed02c537ffdfbfbac02418"
       },
       {
-        "bytes": 1831,
+        "bytes": 1919,
         "path": "integrations/mcp/knowledge/en/how_it_works.md",
-        "sha256": "fd019a1750e0dd80801d03fac81fc8fa8cd45b18f5f342334dd54a2d42c0d37d"
+        "sha256": "e9d77d9c3c2bcc4749fd55684267acb8c7ae3e616bc434c3457e5981cac85680"
       },
       {
         "bytes": 1549,
@@ -31,14 +32,14 @@
         "sha256": "5860ae6ce1c46c7fcdd3d8e3cd2d7b8c459c2aa266de7f6ca3a99aa01a3ff95b"
       },
       {
-        "bytes": 2371,
+        "bytes": 2782,
         "path": "integrations/mcp/knowledge/en/plans.md",
-        "sha256": "b1a2fab71853199bfd74f2738b297e96a005bae4af18ac9ba72d8f2d28e2cc9b"
+        "sha256": "c46e670308a66ad12d564efbf7420d2c26e4f7cb9a60e6a84a41e44df897cea2"
       },
       {
-        "bytes": 1370,
+        "bytes": 1820,
         "path": "integrations/mcp/knowledge/en/privacy.md",
-        "sha256": "afd5acdb120cc29eddf10eb4d28e61b53b4bb646804f2be343f1b8a3df428e40"
+        "sha256": "1c6a0079bc96a4bc0d34bb7dbfbe5a96839f6fd1913b9c8cb77b0129d1215cd8"
       },
       {
         "bytes": 1714,
@@ -46,9 +47,9 @@
         "sha256": "b464c69008e34a58b7cc54fd03dde0b0b471130e34cd86e597bfadd7ab4b5678"
       },
       {
-        "bytes": 2986,
+        "bytes": 3010,
         "path": "integrations/mcp/knowledge/en/setup.md",
-        "sha256": "f96fcf5ba39194c677522e91b83be88c3c2a6738b9838f6447d43b749cfdb741"
+        "sha256": "745ad22d619f582c4e89e53f15fa57c31f09b3e537da695af8a5d5c8cf619992"
       },
       {
         "bytes": 1757,
@@ -63,10 +64,10 @@
       {
         "bytes": 5888,
         "path": "integrations/mcp/knowledge/index.json",
-        "sha256": "59408b2df25e4a0da37f654c9125342e103bee983210f9b3f5e5a55ef248b79e"
+        "sha256": "80e9efc0cd2e88abeb65eb8755e5129d216b05253478ff23acc7d0677064b048"
       }
     ],
-    "sha256": "08ac57047137efc64ee70b2c890b5b2eb42b03ddf2ecab2946bd3ad903e97893",
+    "sha256": "5774d628a0f0859a281fbe9f2306b85809da4c1665702ca0c8593fedc24c3b37",
     "topics": [
       "overview",
       "how_it_works",
@@ -79,6 +80,16 @@
       "setup",
       "glossary"
     ],
-    "version": "2026-11-18.3"
+    "version": "2026-11-25.1"
+  },
+  "skills": {
+    "path": "integrations/mcp/skills/manifest.json",
+    "bytes": 2473,
+    "sha256": "7d403a105b7c9e1b76b88e63124e17ff9fee273ae4f50f5530752c43cf1b9878",
+    "names": [
+      "add-to-project",
+      "fix-from-feedback",
+      "review-round"
+    ]
   }
 }

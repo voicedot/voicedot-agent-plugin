@@ -15,17 +15,27 @@ Maintained by **Good Sheet Sp z o.o.**, the company behind Voicedot.
 | Agent-assisted account setup | [Agent setup](https://voicedot.ai/en/docs/agents) |
 | Support | [Contact Voicedot](https://voicedot.ai/en/support) |
 
-**Version 0.5.0 is a draft source candidate for the next marketplace
-submission.** It follows the MCP behavior in which a connection reads feedback
-from every active address. This public repository and its ZIP are available for
-inspection; they do not imply an approved or published marketplace listing.
+**Version 0.5.0 is a local source candidate for the next marketplace
+submissions (OpenAI and Claude Code).** Its three skills and the MCP contract
+are copied from one recorded Voicedot server revision (`contract/source.json`).
+This public repository and its ZIPs are available for inspection; they do not
+imply a submitted, approved or published marketplace listing.
 
 ## What the plugin does
 
+- Three skills, one per task: `add-to-project` (install the widget and confirm
+  a real widget signal), `fix-from-feedback` (analysis, waiting or fixing on
+  request, closing a pin, a confirmed reply) and `review-round` (a checklist for
+  people to check fixes).
+- Analysis is the default: when the person asks, the agent reads feedback and
+  gives a numbered proposal with contradictions and questions; it changes code
+  only for the items the person names. Waiting for new notes, or fixing them as
+  they arrive, runs only in a work session the person starts in a plain
+  sentence, in a client with MCP tasks or with the Voicedot program. Without
+  those tools the agent reads on request and never builds its own polling loop.
 - Find projects available to the person's current connection and read feedback
-  with its pin, page context, conversation history and team notes.
-- Read feedback from every active address of the authorized projects. Each
-  item identifies its source: a working preview (Direct), the team or a client
+  with its pin, page context, conversation history and team notes. Each item
+  identifies its source: a working preview (Direct), the team or a client
   (Team) or a visitor of the live site (Public). A team handover adds the
   team's instructions to a conversation. Author labels can include a partially
   masked email address.
@@ -108,8 +118,9 @@ person's plan choice remain part of that flow.
 | Path | Purpose |
 | --- | --- |
 | `plugin.json`, `mcp.json` | Canonical package metadata and remote connection declaration |
-| `skills/review-voicedot-feedback/` | Canonical workflow instructions for the agent |
-| `contract/` | Public MCP contract, guides, knowledge and source hashes |
+| `skills/<name>/` | The three skills for OpenAI/Codex, copied from the server revision |
+| `contract/` | Public MCP contract, guide, knowledge, skills manifest and source hashes |
+| `.claude-plugin/marketplace.json` | Claude Code marketplace listing the `adapters/claude-code` plugin |
 | `.codex-plugin/`, `.mcp.json` | Generated OpenAI/Codex compatibility files |
 | `adapters/claude-code/` | Generated Claude Code compatibility adapter |
 | `reviewer/`, `submission/` | Public cases and submission-preparation metadata |
@@ -118,9 +129,10 @@ person's plan choice remain part of that flow.
 
 The stable package name and MCP server key are `voicedot`. The display name is
 **Voicedot**. This repository contains the plugin package; the running MCP,
-authentication and product backend are maintained separately. The generated
-Claude adapter does not imply a Claude marketplace listing or authenticated
-client acceptance.
+authentication and product backend are maintained separately. Claude Code
+installs the adapter with `/plugin marketplace add voicedot/voicedot-agent-plugin`
+and `/plugin install voicedot@voicedot` once a published ref holds it; neither the
+marketplace file nor the generated adapter implies a directory listing.
 
 ## Maintainer checks
 
@@ -133,15 +145,23 @@ npm test
 npm run validate
 npm run package
 npm run package:check
+npm run package:claude
+npm run package:claude:check
+npm run contract:integrity
+npm run validate:claude
+npm run validate:marketplace
 npm run submission:template-check
 ```
 
-Hand-edit the canonical manifests and skill tree, then use `npm run generate`.
-Do not maintain the compatibility artifacts independently. Maintainers with the
-runtime source checkout can additionally run
-`npm run contract:check -- --runtime ../voicedot --ref origin/main` to compare
-the mirror with that runtime revision. `npm run contract:sync` deliberately
-refreshes it and requires review of the resulting diff.
+Hand-edit the canonical manifests, then use `npm run generate`. Do not edit the
+skills or maintain the compatibility artifacts independently. The skills, the
+contract, the guide and the knowledge come from one exact runtime commit:
+`npm run contract:sync -- --runtime ../voicedot --ref <commit>` copies them into
+`skills/<name>/` and `adapters/claude-code/skills/<name>/` and records the commit
+in `contract/source.json`; it never writes back. `npm run contract:check --
+--runtime ../voicedot` compares every copy with the recorded commit and reports
+missing, changed and extra copies; `npm run contract:integrity` checks the copies
+against the recorded skills manifest without a runtime checkout.
 
 Package validation checks the source and archives. It does not prove current
 reviewer access, live OAuth, mobile behavior, portal scans or a demo recording.

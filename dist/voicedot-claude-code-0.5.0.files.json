@@ -1,0 +1,45 @@
+{
+  "package": "voicedot-claude-code-0.5.0",
+  "files": [
+    {
+      "path": ".claude-plugin/plugin.json",
+      "bytes": 846,
+      "sha256": "a0878d3f05463f396b6fce243a13286832067ae815f30e31dec1c94b658efc32"
+    },
+    {
+      "path": ".mcp.json",
+      "bytes": 115,
+      "sha256": "3e40dc21b6012ebdee434c8d3dec99cb591b5f0fe7474f1543c74619f34335ee"
+    },
+    {
+      "path": "assets/icon.png",
+      "bytes": 20566,
+      "sha256": "394e66a4fdaadec8465e4fc432e6f79aebd7a4cd9e3202c209a58bda30e89852"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1065,
+      "sha256": "ea21334798ed9a1cb7a245d80b68c06abe76ad2a4d7ab812ed7b0750cdba7333"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6323,
+      "sha256": "63c762cfafb16087578c9bf5ff49a4485d745c2a5c4c58b04baadd59d9bf36cd"
+    },
+    {
+      "path": "skills/add-to-project/SKILL.md",
+      "bytes": 5515,
+      "sha256": "782ad4009d3714ec3a99e0045382afad391e514f73165b9459369de661e66d67"
+    },
+    {
+      "path": "skills/fix-from-feedback/SKILL.md",
+      "bytes": 7304,
+      "sha256": "e6f5a0934d02c2a502d8a061e8e5ea799784acb252bed2905565293248b4fcbc"
+    },
+    {
+      "path": "skills/review-round/SKILL.md",
+      "bytes": 1996,
+      "sha256": "66e63d7be86dfc1ec8e2825aa75463aa9f9168c4e2e68c50e52aa4a435636222"
+    }
+  ]
+}

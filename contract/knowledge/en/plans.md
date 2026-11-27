@@ -17,12 +17,18 @@ and an unlimited number of external reviewers, who need no account.
 ## Addresses
 
 Every address is an exact HTTPS origin with its port; plain HTTP is refused,
-also for local development, which needs a certificate.
+also for local development, which needs a certificate. The one exception is
+the local preview a Voicedot onboarding link sets up: plain HTTP on
+localhost, 127.0.0.1 or [::1] works there.
 
+- On a plan with the one-address rule, a project collects feedback from one
+  address, its main one; its other addresses wait locked, not deleted, until
+  the plan changes. The projects that were active when the plan changed stay
+  active, but a new project needs a plan change.
 - On a plan with the one-website rule, all public addresses of a project
   belong to one website (one registrable domain and its subdomains) and at most
-  3 addresses count. Addresses that work only on the visitor's own computer
-  never count.
+  3 addresses count.
+- Addresses that work only on the visitor's own computer never count.
 - Other plans allow several websites per project, up to 50 addresses per
   project.
 - An address a coding agent added on the visitor's own computer is confirmed

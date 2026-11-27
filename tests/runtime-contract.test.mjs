@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { REVIEWED_TOOL_COUNT, assertContractMatches, verifyContractIntegrity } from '../scripts/sync-runtime-contract.mjs';
+import { assertContractMatches, verifyContractIntegrity } from '../scripts/sync-runtime-contract.mjs';
 import { renderSubmission, generateSubmission } from '../scripts/generate-submission.mjs';
 const root = resolve(import.meta.dirname, '..');
 test('legacy submission follows the canonical category instead of silently using Productivity', () => {
@@ -19,7 +19,9 @@ test('submission contains every runtime tool with the exact current annotations'
   const contract = verifyContractIntegrity();
   const plugin = JSON.parse(readFileSync(resolve(root, 'plugin.json')));
   const output = renderSubmission(plugin, contract);
-  assert.equal(Object.keys(output.tools).length, REVIEWED_TOOL_COUNT);
+  // The tool count comes from the mirrored contract and its provenance record, not from a constant.
+  assert.equal(Object.keys(output.tools).length, contract.tools.length);
+  assert.equal(JSON.parse(readFileSync(resolve(root, 'contract/source.json'))).toolCount, contract.tools.length);
   for (const tool of contract.tools) assert.deepEqual(output.tools[tool.name].annotations, tool.annotations);
   for (const name of ['resolve_pin_thread', 'resolve_conversation', 'set_pin_statuses', 'confirm_bulk_resolve', 'send_thread_reply']) assert.equal(output.tools[name].annotations.destructiveHint, true);
   assert.equal(output.tools.get_project_installation.annotations.readOnlyHint, false);

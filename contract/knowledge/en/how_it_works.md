@@ -3,7 +3,8 @@
 1. **Install once.** The Voicedot snippet (a configuration line and one
    script) goes into the site's shared layout. A project collects comments
    only from its exact HTTPS addresses (scheme, host and port), local
-   development included.
+   development included, except the local preview a Voicedot onboarding link
+   sets up, where plain HTTP works.
 2. **Point and comment.** A visitor clicks an element, then types what to
    change, or says it where the plan includes voice. The text can be
    corrected before sending. No account, no extension, no screenshots.

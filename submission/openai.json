@@ -1,13 +1,18 @@
 {
   "platform": "OpenAI",
   "status": "non-submitted",
-  "why": "Draft 0.5.0 for Good Sheet Sp z o.o. as the next version of the existing OpenAI plugin, using the 30-tool contract of runtime 388bf69d, the dedicated demo account and the independent coding-demo repository. Case 4 (Fieldwork Notes) changes; public-reply rehearsals are in submission/acceptance-0.5.0.md. Fields below still describe the 0.4.0 evidence. Nothing has been sent for review.",
+  "why": "Candidate 0.5.0 for Good Sheet Sp z o.o. as the next version of the existing OpenAI plugin (0.4.0 listed publicly since 16 November per the portal record). The three skills (add-to-project, fix-from-feedback, review-round) and the 30-tool contract are copied from runtime ce7d1dd8; onboardingSkill is ./skills/add-to-project/SKILL.md. Review cases 2 and 4 (Fieldwork Notes) now expect a proposal for the person's decision and no change. The fields below after the first one describe the 0.4.0 evidence. Nothing has been sent for review.",
   "pageOrSourceBlocker": {
     "kind": "verified-page",
     "source": "https://developers.openai.com/plugins/deploy/submission",
     "reason": "Official submission guidance establishes portal materials, the required role and identity boundary, domain challenge, country, release notes, prompt cases, and final attestation."
   },
   "fields": [
+    {
+      "name": "0.5.0 candidate package",
+      "status": "prepared-locally",
+      "reason": "Local ZIP built from runtime ce7d1dd8 (contract/source.json); skills, contract and generated chatgpt-app-submission.json pass contract:check, contract:integrity, generate:check and package:check. Needs before upload: production serving the same skills and contract, a fresh portal scan after the tool changes, review of cases 1 to 5 against the demo account, and a new recording of the Fieldwork case (the v3 film shows the earlier handover-only behavior)."
+    },
     {
       "name": "Current runtime contract and account setup",
       "status": "candidate-prepared",
@@ -50,8 +55,8 @@
     },
     {
       "name": "demo recording",
-      "status": "hosted-and-verified",
-      "reason": "The owner supplied the 1 November v3 recording and a Dropbox viewing link. The six-minute 1920x1080 file matches its expected SHA256 and decodes completely. Desktop review cases, coding-to-human-review workflow and the native phone read/refusal chapter were inspected. The Dropbox link plays while signed out, offers 1080p and supports seeking to the middle and end without account access. The verified URL is present in canonical review metadata. Voice quality acceptance remains with the owner; technical playback is not a human listening assessment."
+      "status": "needs-update-for-0.5.0",
+      "reason": "The v3 recording of 1 November shows the 0.4.0 Fieldwork case, in which only the handed-over conversation was visible. For 0.5.0 the Fieldwork chapter must show both Team conversations, the handed-over one named, and a proposal with no change; the Harbor Notes open-feedback chapter ends with a numbered list for the person's decision instead of edits. The URL in plugin.json still points to v3 until the owner records and hosts the new film."
     },
     {
       "name": "final attestation",
@@ -81,7 +86,9 @@
   ],
   "result": {
     "status": "blocked",
-    "claim": "No review submission. Listing selected locally; dedicated production reviewer login, final hosted v3 film and native mobile chapter verified; exact three negative cases now pass alongside earlier five positive cases. Secure reviewer fields are saved in the existing OpenAI draft after owner consent. Final ZIP/reupload, saved-version scans/checks, immutable release evidence and owner identity/attestations remain. Do not infer portal readiness from package validation."
+    "claim": "No review submission. 0.5.0 is a local candidate; the 0.4.0 evidence below stays history. A new recording of the changed cases, a portal rescan of the current tools, a final ZIP from the production runtime revision and owner attestations remain. Do not infer portal readiness from package validation."
   },
-  "recovery": "Complete remaining evidence and human actions, add and verify the recording, rebuild and inspect the final ZIP, replace the same saved draft while preserving its identity and MCP binding, recheck portal findings, and obtain owner attestations. Submit only after Piotr explicitly says wyślij."
+  "recovery": "Complete remaining evidence and human actions, add and verify the recording, rebuild and inspect the final ZIP, replace the same saved draft while preserving its identity and MCP binding, recheck portal findings, and obtain owner attestations. Submit only after Piotr explicitly says wyślij.",
+  "candidateVersion": "0.5.0",
+  "checkedOn": "2026-11-27"
 }

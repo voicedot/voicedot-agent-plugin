@@ -35,9 +35,9 @@
 
 1. With the "Set up projects and addresses" permission and a plan that allows
    another project, `create_project` adds a project for the exact HTTPS
-   address the human gave. If the plan allows one project, the human uses the
-   existing project. `add_project_address` adds another exact address the
-   human asked for.
+   address the human gave. If the plan allows no new project
+   (`project_limit_reached`), the human uses an existing one.
+   `add_project_address` adds another exact address the human asked for.
    A Team member also needs the owner's "Can create projects" permission to
    create another project. Every active Team member can work with addresses
    of existing workspace projects; the connection's own write permission

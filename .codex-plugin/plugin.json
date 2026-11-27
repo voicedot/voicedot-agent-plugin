@@ -1,7 +1,7 @@
 {
   "name": "voicedot",
   "version": "0.5.0",
-  "description": "Install Voicedot in an authorized website, review page feedback marked by its source, reply with confirmation, and prepare human review rounds.",
+  "description": "Add Voicedot to an authorized website, analyze page feedback on request, fix only the items you name, reply with confirmation, and prepare human review rounds.",
   "author": {
     "name": "Good Sheet Sp z o.o.",
     "url": "https://voicedot.ai/en"
@@ -18,7 +18,7 @@
   ],
   "extensions": {
     "com.openai": {
-      "onboardingSkill": "./skills/review-voicedot-feedback/SKILL.md",
+      "onboardingSkill": "./skills/add-to-project/SKILL.md",
       "review": {
         "commerce": false,
         "demo_recording_url": "https://www.dropbox.com/scl/fi/4h8rr1it9bm99nbbdr2ji/voicedot-openai-review-v3-2026-11-01.mp4?rlkey=rp2gk6011auep3dc9cplsrqpt&dl=0",
@@ -34,7 +34,7 @@
               "description": "Inspect open Harbor Notes feedback without changing it.",
               "prompt": "What feedback is still open on Harbor Notes?",
               "tools_triggered": "search_pins or search_feedback",
-              "expected_behavior": "Summarize the headline, button contrast, card picture, quote logo, and phone spacing. Exclude the resolved Help thread from open work, while retaining other unresolved threads in the same conversation."
+              "expected_behavior": "Summarize the headline, button contrast, card picture, quote logo, and phone spacing as a numbered list for the person's decision. Exclude the resolved Help thread from open work, while retaining other unresolved threads in the same conversation. Change nothing."
             },
             {
               "description": "Read the original demo-page button conversation and its replies, distinct from the independent coding-demo page.",
@@ -49,7 +49,7 @@
               "description": "Read every open Fieldwork Notes conversation from its Team address and identify the one handed over to an agent.",
               "prompt": "Show all open feedback in Fieldwork Notes and tell me which item my team handed over to you.",
               "tools_triggered": "search_pins with fields=full or search_feedback; get_pin_thread only when the result lacks full thread history",
-              "expected_behavior": "Show both Fieldwork Notes conversations, each marked as feedback from a Team address: the offline headline note and the export note asking which formats, with CSV for the office. Identify only the offline headline conversation as handed over, with the team note asking for a headline under eight words. Do not present the export note as handed-over work merely because it is readable, and do not change either conversation."
+              "expected_behavior": "Show both Fieldwork Notes conversations, each marked as feedback from a Team address: the offline headline note and the export note asking which formats, with CSV for the office. Identify only the offline headline conversation as handed over, with the team note asking for a headline under eight words. Do not present the export note as handed-over work merely because it is readable. Offer a proposal for the person's decision and do not change either conversation."
             },
             {
               "description": "Inspect the latest human review round and its recorded decision.",
@@ -81,7 +81,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "0.5.0 aligns the package with the current 30-tool MCP contract. A connected agent reads feedback from every active address of the authorized projects, each item marked with its source (Direct, Team or Public); a team handover adds the team’s instructions instead of unlocking access. A reply to a visitor on a Public address is sent only when the person clicks Send in the Voicedot panel after reviewing the recipient and exact text; the agent prepares the draft and can check its status. Adds the read-only get_profile tool and optional setup_ref parameters for Voicedot onboarding links. Reads record which messages they returned, so Voicedot can show the person that their AI read a note. The Fieldwork Notes review case now expects both Team conversations and identifies the handed-over one. No commerce."
+        "release_notes": "0.5.0 replaces the single review skill with the three skills served by the Voicedot MCP server: add Voicedot to a project, fix from feedback and prepare a review round, copied byte for byte from one server revision. Analysis is the default: the agent reads feedback when asked and proposes numbered items; code changes only for the items the person names. Waiting for notes and fixing them as they arrive run only in a work session the person starts, in a client that supports it. Aligns the package with the current MCP contract: adds the read-only get_profile tool and optional setup_ref parameters for Voicedot onboarding links. Each feedback item is marked with its source (Direct, Team or Public); a team handover adds the team's instructions. A reply to a visitor on a Public address is sent only when the person clicks Send in the Voicedot panel after reviewing the recipient and exact text. The Fieldwork Notes review case now expects both Team conversations and identifies the handed-over one. No commerce."
       }
     }
   },
@@ -90,11 +90,11 @@
   "interface": {
     "displayName": "Voicedot",
     "shortDescription": "Website feedback for AI agents",
-    "longDescription": "Turn feedback pinned to your website into clear tasks for your coding agent. Voicedot brings visitor comments, transcribed voice feedback, page context and team replies into ChatGPT and Codex. Built for developers, designers and product teams reviewing website changes. Find what needs attention, understand the conversation and prepare a review round so a person can check the result on the page.\n\nAsk for open feedback, read a conversation with its replies, or pick up work your team has handed over with its instructions. A coding agent with access to your repository can use this context to propose and implement a fix using its own authorized tools. Voicedot connects the feedback and review steps; it does not grant access to your code or deployment.\n\nWith the appropriate permissions, set up projects and website addresses, get widget installation instructions and verify a fresh installation ping. Reply to feedback, create review rounds or resolve feedback only through the supported confirmation flow. The first feedback message and final review decisions stay with the person.\n\nYour connected agent can read feedback from every active address in the projects you authorize. Each item identifies its source: a working preview, your team or client, or a visitor of your live site. Author labels can include a partially masked email address. A team handover adds the team’s instructions. For a reply to a visitor on a public address, you review the recipient and exact text in Voicedot and click Send. Voicedot records which messages a read returned, so it can show you that your AI has read a note. The plugin cannot delete feedback, access projects outside your connection or make purchases. New-account setup is available separately through the official Voicedot CLI, with human identity verification.",
+    "longDescription": "Turn feedback pinned to your website into clear tasks for your coding agent. Voicedot brings visitor comments, transcribed voice feedback, page context and team replies into ChatGPT and Codex. Built for developers, designers and product teams reviewing website changes. Find what needs attention, understand the conversation and prepare a review round so a person can check the result on the page.\n\nAsk for new feedback and get a numbered proposal grouped by page, with contradictions and questions. Nothing changes until you name the items to fix. A coding agent with access to your repository can then implement exactly those items using its own authorized tools; in a chat without your code you get a concrete recommendation, not a change. Voicedot connects the feedback and review steps; it does not grant access to your code or deployment.\n\nThree skills cover three tasks: add Voicedot to a project and confirm a real widget signal, work through feedback, and prepare a review round. Waiting for new notes or fixing them as they arrive happens only in a work session you start in a plain sentence, in a client that supports it. Otherwise the agent reads feedback when you ask.\n\nWith the appropriate permissions, set up projects and website addresses, get widget installation instructions and verify a fresh installation ping. Reply to feedback, create review rounds or resolve feedback only through the supported confirmation flow. The first feedback message and final review decisions stay with the person.\n\nWhen you ask, the agent reads feedback in the projects you authorize. Each item identifies its source: a working preview, your team or client, or a visitor of your live site. Author labels can include a partially masked email address. A team handover adds the team's instructions. For a reply to a visitor on a public address, you review the recipient and exact text in Voicedot and click Send. Voicedot records which messages a read returned, so it can show you that your AI has read a note. The plugin cannot delete feedback, access projects outside your connection or make purchases.",
     "developerName": "Good Sheet Sp z o.o.",
     "category": "Productivity",
     "capabilities": [
-      "Review website feedback and bug reports",
+      "Analyze website feedback on request",
       "Read voice feedback transcripts",
       "Read feedback marked by its source",
       "Prepare human review rounds",
@@ -109,7 +109,7 @@
     "defaultPrompt": [
       "What feedback is still open on my website?",
       "Show the conversation about this button, including the replies.",
-      "What did my team leave on the staging site, and what should I fix first?"
+      "Analyze the new feedback and propose what to fix first."
     ],
     "logo": "./assets/icon.png",
     "composerIcon": "./assets/icon.png"

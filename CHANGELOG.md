@@ -1,13 +1,23 @@
 # Changelog
 
-## 0.5.0 - 2026-11-19 (draft, not submitted)
+## 0.5.0 - 2026-11-27 (local candidate, not submitted)
 
-- Mirror the 30-tool MCP contract of runtime revision `388bf69d`: adds the read-only `get_profile` and optional `setup_ref` on `get_next_steps` and `add_project_address`; existing tools, scopes and annotations stay compatible with 0.4.0.
-- A connection now reads feedback from every active address of its authorized projects, each item marked with `addressMode` (`direct`, `team`, `public`). Remove the promise that Team and Public addresses expose only handed-over conversations; a handover adds the team's note.
-- Replies to a visitor on a Public address: the agent drafts, the person reviews the recipient and exact text in the Voicedot panel and clicks Send, which sends once. `send_thread_reply` reports `awaiting_approval` or `sent` there.
-- State that reads returning feedback text record which messages they returned, so Voicedot can show that the AI read a note (wording depends on the runtime tool descriptions of worker M4).
-- Replace review case 4 (Fieldwork Notes): both Team conversations are readable, only the offline headline one is handed over. Add owner-run functional rehearsals for public feedback and panel-approved replies in `submission/acceptance-0.5.0.md`.
-- Listing: capability "Read feedback marked by its source" and a new third starter prompt.
+- Replace the single `review-voicedot-feedback` skill with the three skills the Voicedot MCP server serves (`add-to-project`, `fix-from-feedback`, `review-round`), copied byte for byte with their SHA-256 manifest into `skills/<name>/` (OpenAI/Codex) and `adapters/claude-code/skills/<name>/` (Claude Code) from one recorded runtime commit.
+- `contract:sync --runtime <repo> --ref <commit>` also copies the skills manifest and the skills; `contract:check` and `contract:integrity` report missing, changed and extra copies in both adapters, and packaging checks the skills in both ZIPs. The tool count comes from the mirrored contract (`toolCount` in `contract/source.json`), not from a constant.
+- Analysis is the default: the agent reads feedback on request and changes code only for the items the person names; waiting and fixing as notes arrive need a work session the person starts. Without `review_feedback` (older or partly approved catalogs) analysis uses `search_pins` and `get_pin_thread` on request.
+- Mirror the 30-tool contract of the recorded runtime revision: adds the read-only `get_profile` and optional `setup_ref` on `get_next_steps` and `add_project_address`; existing tools, scopes and annotations stay compatible with 0.4.0.
+- Each feedback item is marked with `addressMode` (`direct`, `team`, `public`); a handover adds the team's note. Replies to a visitor on a Public address are sent only after the person clicks Send in the Voicedot panel.
+- Claude Code: `.claude-plugin/marketplace.json` lists the `voicedot` plugin from `./adapters/claude-code`; the adapter has its icon, privacy, terms, support and documentation addresses, README with install lines, license and the three skills (from 0.4.1 packaging).
+- OpenAI: `onboardingSkill` is `./skills/add-to-project/SKILL.md`; review cases 2 and 4 (Fieldwork Notes) expect a proposal for the person's decision and no change.
+- Official MCP Registry: `submission/registry/server.json` (`ai.voicedot/feedback`, remote `streamable-http`).
+
+## 0.4.1 - 2026-11-01 (Anthropic preparation; not submitted)
+
+- Generate a self-contained Claude plugin with a README explaining requests, returned data, approvals and optional CLI setup, plus the MIT license and brand icon.
+- Add the visible name, product and source links, legal and support links to the generated Claude manifest; keep the stable identifier `voicedot`.
+- Add a deterministic standalone Claude ZIP, inventory and digest; validate the plugin with the directory profile of the official Claude Code CLI.
+- Replace the obsolete Anthropic submission map with the current developer-portal route and a separate connector preparation checklist.
+- Preserve the 0.4.0 OpenAI artifact and its MCP endpoint, runtime contract and skill behavior unchanged.
 
 ## 0.4.0 - 2026-10-29 (submission candidate)
 

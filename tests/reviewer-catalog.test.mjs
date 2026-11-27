@@ -14,7 +14,7 @@ test('public reviewer catalog has the exact synthetic P1-P5/N1-N3 contract', () 
     assert.equal(item.readOnly, true);
     assert.ok(item.projection && item.outcome);
   }
-  assert.match(readFileSync(resolve(root, 'reviewer/README.md'), 'utf8'), /skills\/review-voicedot-feedback\/SKILL\.md/);
+  assert.match(readFileSync(resolve(root, 'reviewer/README.md'), 'utf8'), /skills\/fix-from-feedback\/SKILL\.md/);
   const text = JSON.stringify(catalog).toLowerCase();
   for (const forbidden of ['@', 'bearer ', 'password', 'mcp.voicedot.ai', '/users/']) assert.ok(!text.includes(forbidden));
 });

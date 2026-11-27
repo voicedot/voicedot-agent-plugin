@@ -4,6 +4,7 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { relative, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { assertPublicText, validatePackage } from './validate-package.mjs';
+import { SKILL_TARGETS, assertPackagedSkills, readSkillsManifest } from './sync-runtime-contract.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const dist = resolve(root, 'dist');
@@ -77,6 +78,24 @@ export function serializeStableZip(entries) {
   ending.writeUInt32LE(directoryBytes, 12);
   ending.writeUInt32LE(offset, 16);
   return Buffer.concat([...local, ...central, ending]);
+}
+
+/** Entries (path -> bytes) of a ZIP written by serializeStableZip: stored, no data descriptors. */
+export function readStableZip(archive) {
+  const entries = new Map();
+  let offset = 0;
+  while (archive.readUInt32LE(offset) === 0x04034b50) {
+    if (archive.readUInt16LE(offset + 8) !== 0) throw new Error('ZIP entry is not stored');
+    const size = archive.readUInt32LE(offset + 18);
+    const nameLength = archive.readUInt16LE(offset + 26);
+    const extraLength = archive.readUInt16LE(offset + 28);
+    const path = archive.subarray(offset + 30, offset + 30 + nameLength).toString('utf8');
+    const start = offset + 30 + nameLength + extraLength;
+    if (entries.has(path)) throw new Error(`duplicate ZIP entry: ${path}`);
+    entries.set(path, archive.subarray(start, start + size));
+    offset = start + size;
+  }
+  return entries;
 }
 
 export function serializeStableGzip(payload) {
@@ -218,6 +237,11 @@ export function buildPackage() {
   const archive = serializeStableGzip(tar);
   const zipArchive = serializeStableZip(entries);
   validateUstarInventory(archive, { package: name, files: inventory });
+  // Both skills trees in the ZIP are exactly the runtime skills of contract/skills/manifest.json, also inside the ZIP.
+  const zipped = readStableZip(zipArchive);
+  const manifest = JSON.parse(zipped.get('contract/skills/manifest.json') || 'null');
+  if (JSON.stringify(manifest) !== JSON.stringify(readSkillsManifest())) throw new Error('ZIP lacks the runtime skills manifest');
+  for (const target of SKILL_TARGETS) assertPackagedSkills(manifest, zipped, `${target}/`);
   const digest = createHash('sha256').update(archive).digest('hex');
   const zipDigest = createHash('sha256').update(zipArchive).digest('hex');
   return { archive, zipArchive, inventory: `${JSON.stringify({ package: name, files: inventory }, null, 2)}\n`, digest: `${digest}  ${name}.tar.gz\n`, zipDigest: `${zipDigest}  ${name}.zip\n` };
