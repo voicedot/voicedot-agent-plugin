@@ -27,6 +27,7 @@ test('Claude package is self-contained with disclosure, license and listing asse
   assert.match(readme, /\/plugin marketplace add voicedot\/voicedot-agent-plugin/);
   assert.match(readme, /\/plugin install voicedot@voicedot/);
   assert.match(readme, /Analysis is the default/);
+  assert.match(readme, /"plugin_voicedot_voicedot:fix-from-feedback": "off"/);
   assert.doesNotMatch(readme, /\{\{[A-Z_]+\}\}/);
   assert.deepEqual(JSON.parse(files.get('.mcp.json')), {
     mcpServers: { voicedot: { type: 'http', url: 'https://mcp.voicedot.ai/mcp' } },

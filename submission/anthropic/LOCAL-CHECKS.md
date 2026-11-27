@@ -1,4 +1,34 @@
-# Local preparation receipt — 1 November 2026
+# Local preparation receipts
+
+## 0.5.0 — 27 November 2026
+
+Local package preparation, not Anthropic approval.
+
+- Base: draft `claude/plugin-0.5.0` (`c7671a1`) with the 0.4.1 Claude packaging
+  from `codex/anthropic-directory-0.4.1` (`d598542`). Frozen OpenAI 0.4.0 files
+  are unchanged.
+- Contract, guide, knowledge and the three skills come from the runtime commit
+  recorded in `../../contract/source.json`; `contract:check` against that
+  commit, `contract:integrity`, `generate:check`, `package:check` and
+  `package:claude:check` pass; repository tests pass.
+- Claude Code validator 2.1.332: `claude plugin validate ./adapters/claude-code
+  --strict --profile directory` and `claude plugin validate . --strict` (the
+  marketplace) pass with no warning and no advice.
+- Standalone Claude ZIP `voicedot-claude-code-0.5.0.zip`: manifest, remote MCP
+  declaration, README, license, icon and the three skills; its SHA-256 is in
+  `../../dist/voicedot-claude-code-0.5.0.zip.sha256`.
+- The contract has 30 tools without titles; the connector's title requirement
+  remains a separate owner decision.
+- Local Claude Code 2.1.332 trial against a loopback stack of the same runtime
+  commit (not production): marketplace add and install from a local path,
+  OAuth, one natural request ran `voicedot:fix-from-feedback` and read the
+  demo data. With MCP server skills on, each skill is listed twice (plugin and
+  server copy); the README's `skillOverrides` lines list each once. With the
+  Voicedot program's user entry for the same URL, Claude Code drops the
+  plugin's server and the program's connection runs start, batch and stop, in
+  both installation orders.
+
+## 0.4.1 — 1 November 2026
 
 This receipt covers local package preparation, not Anthropic approval.
 

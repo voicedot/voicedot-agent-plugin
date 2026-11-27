@@ -46,6 +46,19 @@ plain sentence, in a client with MCP tasks or with the Voicedot program; a new
 conversation starts in analysis again. Without the session tools the agent reads
 feedback on request and never builds its own polling loop.
 
+Claude Code with MCP server skills turned on (beta) can also list the server's
+own copies as `plugin_voicedot_voicedot:<name>` beside the plugin's
+`voicedot:<name>`; both copies have the same bytes. To list each skill once, add
+this to your Claude Code user settings (`~/.claude/settings.json`):
+
+```json
+"skillOverrides": {
+  "plugin_voicedot_voicedot:add-to-project": "off",
+  "plugin_voicedot_voicedot:fix-from-feedback": "off",
+  "plugin_voicedot_voicedot:review-round": "off"
+}
+```
+
 If the Voicedot program is installed for a project folder, Claude Code keeps
 using the program's own connection there; the plugin adds its skills. One work
 session belongs to one connection from start to stop: status, waiting and stop go
