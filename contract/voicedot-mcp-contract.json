@@ -653,7 +653,8 @@
       "requiredScopes": [
         "projects:read",
         "projects:addresses"
-      ]
+      ],
+      "title": "Add site address"
     },
     {
       "annotations": {
@@ -704,7 +705,8 @@
       "requiredScopes": [
         "projects:read",
         "feedback:resolve"
-      ]
+      ],
+      "title": "Resolve selected discussions"
     },
     {
       "annotations": {
@@ -755,7 +757,8 @@
       "requiredScopes": [
         "projects:read",
         "feedback:review"
-      ]
+      ],
+      "title": "Create review round"
     },
     {
       "annotations": {
@@ -804,7 +807,8 @@
       "requiredScopes": [
         "projects:read",
         "projects:create"
-      ]
+      ],
+      "title": "Create project"
     },
     {
       "annotations": {
@@ -847,7 +851,8 @@
       "name": "explain_voicedot",
       "requiredScopes": [
         "projects:read"
-      ]
+      ],
+      "title": "Explain Voicedot"
     },
     {
       "annotations": {
@@ -902,7 +907,8 @@
         "projects:read",
         "feedback:read",
         "feedback:evidence"
-      ]
+      ],
+      "title": "Read conversation"
     },
     {
       "annotations": {
@@ -945,7 +951,8 @@
       "name": "get_next_steps",
       "requiredScopes": [
         "projects:read"
-      ]
+      ],
+      "title": "Show next steps"
     },
     {
       "annotations": {
@@ -1105,7 +1112,8 @@
         "projects:read",
         "feedback:read",
         "feedback:evidence"
-      ]
+      ],
+      "title": "Get page feedback"
     },
     {
       "annotations": {
@@ -1143,7 +1151,8 @@
         "projects:read",
         "feedback:read",
         "feedback:evidence"
-      ]
+      ],
+      "title": "Read pin thread"
     },
     {
       "annotations": {
@@ -1161,7 +1170,8 @@
       "name": "get_profile",
       "requiredScopes": [
         "projects:read"
-      ]
+      ],
+      "title": "Show connected account"
     },
     {
       "annotations": {
@@ -1211,7 +1221,8 @@
       "name": "get_project_installation",
       "requiredScopes": [
         "projects:read"
-      ]
+      ],
+      "title": "Get widget setup instructions"
     },
     {
       "annotations": {
@@ -1273,7 +1284,8 @@
       "name": "get_project_installation_status",
       "requiredScopes": [
         "projects:read"
-      ]
+      ],
+      "title": "Check widget installation"
     },
     {
       "annotations": {
@@ -1326,7 +1338,8 @@
       "requiredScopes": [
         "projects:read",
         "feedback:read"
-      ]
+      ],
+      "title": "Show feedback counts"
     },
     {
       "annotations": {
@@ -1354,7 +1367,8 @@
         "projects:read",
         "feedback:read",
         "feedback:evidence"
-      ]
+      ],
+      "title": "Show held feedback summary"
     },
     {
       "annotations": {
@@ -1399,7 +1413,8 @@
         "projects:read",
         "feedback:read",
         "feedback:evidence"
-      ]
+      ],
+      "title": "Read review round"
     },
     {
       "annotations": {
@@ -1417,7 +1432,8 @@
       "name": "list_projects",
       "requiredScopes": [
         "projects:read"
-      ]
+      ],
+      "title": "List projects"
     },
     {
       "annotations": {
@@ -1449,7 +1465,8 @@
       "requiredScopes": [
         "projects:read",
         "feedback:read"
-      ]
+      ],
+      "title": "List review rounds"
     },
     {
       "annotations": {
@@ -1495,7 +1512,8 @@
         "projects:read",
         "feedback:read",
         "feedback:evidence"
-      ]
+      ],
+      "title": "Match an element attribute"
     },
     {
       "annotations": {
@@ -1707,7 +1725,8 @@
         "feedback:read",
         "feedback:evidence",
         "feedback:resolve"
-      ]
+      ],
+      "title": "Preview discussions to resolve"
     },
     {
       "annotations": {
@@ -1874,7 +1893,8 @@
         "projects:read",
         "feedback:read",
         "feedback:evidence"
-      ]
+      ],
+      "title": "Gather feedback evidence"
     },
     {
       "annotations": {
@@ -2018,7 +2038,8 @@
         "projects:read",
         "feedback:read",
         "feedback:review"
-      ]
+      ],
+      "title": "Prepare review round"
     },
     {
       "annotations": {
@@ -2060,7 +2081,8 @@
       "requiredScopes": [
         "projects:read",
         "feedback:reply"
-      ]
+      ],
+      "title": "Draft reply"
     },
     {
       "annotations": {
@@ -2114,7 +2136,8 @@
       "requiredScopes": [
         "projects:read",
         "feedback:resolve"
-      ]
+      ],
+      "title": "Resolve whole conversation"
     },
     {
       "annotations": {
@@ -2173,7 +2196,8 @@
       "requiredScopes": [
         "projects:read",
         "feedback:resolve"
-      ]
+      ],
+      "title": "Resolve a pin discussion"
     },
     {
       "annotations": {
@@ -2199,7 +2223,8 @@
       "name": "resolve_project_context",
       "requiredScopes": [
         "projects:read"
-      ]
+      ],
+      "title": "Identify the project"
     },
     {
       "annotations": {
@@ -2377,7 +2402,8 @@
       "requiredScopes": [
         "projects:read",
         "feedback:read"
-      ]
+      ],
+      "title": "Search feedback"
     },
     {
       "annotations": {
@@ -2544,7 +2570,8 @@
       "requiredScopes": [
         "projects:read",
         "feedback:read"
-      ]
+      ],
+      "title": "Search feedback across projects"
     },
     {
       "annotations": {
@@ -2753,7 +2780,8 @@
         "projects:read",
         "feedback:read",
         "feedback:evidence"
-      ]
+      ],
+      "title": "Search pins"
     },
     {
       "annotations": {
@@ -2828,7 +2856,8 @@
       "requiredScopes": [
         "projects:read",
         "feedback:reply"
-      ]
+      ],
+      "title": "Submit a prepared reply"
     },
     {
       "annotations": {
@@ -2877,7 +2906,8 @@
       "requiredScopes": [
         "projects:read",
         "feedback:resolve"
-      ]
+      ],
+      "title": "Show or hide pins"
     }
   ]
 }

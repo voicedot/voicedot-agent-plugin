@@ -24,8 +24,8 @@
       "resources": [
         {
           "uri": "skill://voicedot/fix-from-feedback/SKILL.md",
-          "digest": "sha256:e6f5a0934d02c2a502d8a061e8e5ea799784acb252bed2905565293248b4fcbc",
-          "size": 7304
+          "digest": "sha256:50f8dfd4a4f1b4316968c9d7e474ca010c782c1c29d1bba5ddd7e5d623e14d86",
+          "size": 8024
         }
       ]
     },
