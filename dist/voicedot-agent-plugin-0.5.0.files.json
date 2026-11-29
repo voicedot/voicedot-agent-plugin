@@ -129,7 +129,7 @@
     {
       "path": "contract/source.json",
       "bytes": 3128,
-      "sha256": "7e9302a129085a0ae85fb4792182f84b54aa9bb61a2b664a131789fb4635af56"
+      "sha256": "a52f91b989a80d4be9c4a153392460b19c3ef2050c0cf2d3c7768149cb018347"
     },
     {
       "path": "contract/voicedot-mcp-contract.json",

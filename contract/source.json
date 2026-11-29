@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/piotrsynowiec/voicedot",
-  "commit": "51fab239eb71731aafdff8ff8d5769f6d76c3b88",
+  "commit": "f12272d2e33f9f2a14e3d20b413b77f05cdc9a5d",
   "path": "integrations/mcp/contract/voicedot-mcp-contract.json",
   "sha256": "876a9fb006101eeebab7dd72b6cbe448c8013c360088abec5dd5e828f85ac081",
   "toolCount": 30,
