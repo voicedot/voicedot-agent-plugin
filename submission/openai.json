@@ -40,7 +40,7 @@
     },
     {
       "name": "OAuth and domain challenge",
-      "status": "historical-0.4.0",
+      "status": "verified-for-saved-draft",
       "reason": "History (0.4.0): On 1 November the same saved draft visibly reports Configured, Authorized, Domain verified, 29 tools and no findings in its latest MCP scan, dated two days earlier. Metadata reports No findings and the skill Checks passed. No new scan or upload was triggered. The saved listing and bundle still require final replacement after film hosting. Earlier reconnect and refresh tests remain historical; revoked-bearer HTTP replay remains separate. For 0.5.0 no fresh OAuth or portal scan has been run."
     },
     {

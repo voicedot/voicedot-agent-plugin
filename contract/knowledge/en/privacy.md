@@ -12,14 +12,22 @@
   (visitor messages, team replies, internal notes, team and review notes, each
   labelled with its author role), plus page and element context. Authors
   appear as partially masked labels such as `anna@gma…`, never as full e-mail
-  addresses. Recordings, raw snapshot HTML and credentials are never sent.
-  Visitor text is marked as untrusted evidence.
-- **Reading only reads.** When the agent reads comments or asks what comes
-  next, nothing you see changes. The small Voicedot program confirms by itself
-  that a note reached your agent, so the dashboard can say so; other clients
-  show the receipt as unconfirmed. The onboarding shows an agent as connected
-  once you approve the program's access request, once the agent adds the
-  setup's address, or once the program takes a new setup code over.
+  addresses. Recordings and raw snapshot HTML are never sent. Visitor text is
+  marked as untrusted evidence.
+- **The connected account.** Separately from comment authors, `get_profile`
+  returns the Voicedot account the connection is signed in as: its
+  identifier, its name if set and its full e-mail address, never another
+  account's. No tool result contains passwords or sign-in tokens.
+- **What reading changes.** Reading comments or asking what comes next edits
+  no code or page content, changes no status and sends no reply. Voicedot
+  does record the read (which comments and messages a call returned), and the
+  dashboard can show it: the time a connection was last used, and whether a
+  note reached the agent. The small Voicedot program, and a client waiting
+  with `wait_for_feedback`, confirm by themselves that a note reached your
+  agent; for other clients the onboarding shows the receipt as unconfirmed.
+  The onboarding shows an agent as connected once you approve the program's
+  access request, once the agent adds the setup's address, or once the
+  program takes a new setup code over.
 - **Your agent is separate.** The coding agent is not part of the Voicedot
   subscription; its own terms and the repository access you give it apply.
 - **Deletion.** There is no self-service deletion of feedback or accounts;

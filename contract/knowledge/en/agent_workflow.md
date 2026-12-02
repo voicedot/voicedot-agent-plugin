@@ -24,7 +24,9 @@
   the preview session it opens, a batch every 10 minutes for 60 minutes by
   default. Other visitors' notes on the same project or address never join it.
   Fixing never publishes; "stop" ends it. A new project, folder or
-  conversation starts in analysis again.
+  conversation starts in analysis again. Naming items is the rule of analysis:
+  in Voicedot's own onboarding the person can also allow, once and on purpose,
+  the fix of their own first note; after it the agent works in analysis.
 - **Replies.** A reply the agent sends after the human approved its exact text
   appears in the widget thread at that pin, marked as sent via the agent. It
   is not e-mailed.

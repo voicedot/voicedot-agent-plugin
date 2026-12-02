@@ -1,6 +1,6 @@
 ---
 name: review-round
-description: Prepare a Voicedot review round so the team can check shipped fixes item by item. Use when the person says "Przygotuj rundę do sprawdzenia", "Przygotuj rundę poprawek do sprawdzenia", "Prepare a review round", "send the fixes for review" or asks for a checklist of fixes to verify in Voicedot.
+description: Prepare a Voicedot review round so the team can check shipped fixes item by item. Use when the person asks to prepare a review round, send fixes for review or create a checklist of fixes to verify, in any language.
 ---
 
 # Prepare a review round
@@ -22,8 +22,9 @@ no pin and reaches no visitor. It needs the "feedback:review" permission; withou
 
 Always:
 
+- Interpret requests by intent in any language; English examples are not required commands.
 - Write to the person in their language, also after a form or an approval page; times in their time zone; in
-  Polish impersonal or present forms, never a gendered past ("Dodałem", "Prosiłeś").
+  Polish impersonal or present forms, never a gendered past.
 - Never turn off certificate checks (`curl -k`, `--insecure`, `NODE_TLS_REJECT_UNAUTHORIZED=0`); a certificate
   error: tell the person and wait.
 - Report what changed and what remains.

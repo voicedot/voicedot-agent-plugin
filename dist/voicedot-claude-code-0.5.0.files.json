@@ -23,23 +23,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 6950,
-      "sha256": "7191dc00e6f6c34346bc3202193f88c127b5c58b052b1ce37191ffc79a258d6e"
+      "bytes": 7457,
+      "sha256": "a9e097e647ff7e872fc199e9c321c6add9a0c46d1675eed0182d04113cbbf7ab"
     },
     {
       "path": "skills/add-to-project/SKILL.md",
-      "bytes": 5515,
-      "sha256": "782ad4009d3714ec3a99e0045382afad391e514f73165b9459369de661e66d67"
+      "bytes": 5497,
+      "sha256": "aa1fc4f1bbbbb8799b682f044205eee99c00e29e4f4b6f0280896f4d5eb23835"
     },
     {
       "path": "skills/fix-from-feedback/SKILL.md",
-      "bytes": 8024,
-      "sha256": "50f8dfd4a4f1b4316968c9d7e474ca010c782c1c29d1bba5ddd7e5d623e14d86"
+      "bytes": 7668,
+      "sha256": "2e4b459a29cc4191ebdcbd50baf5953551340471c8c0fc5fe3ef207d8a0fc39c"
     },
     {
       "path": "skills/review-round/SKILL.md",
-      "bytes": 1996,
-      "sha256": "66e63d7be86dfc1ec8e2825aa75463aa9f9168c4e2e68c50e52aa4a435636222"
+      "bytes": 1980,
+      "sha256": "b45b2f3173e8b84a7846e42e29972e46b69243f7fba75e33bf2264310c657627"
     }
   ]
 }

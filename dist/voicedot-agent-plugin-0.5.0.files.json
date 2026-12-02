@@ -3,8 +3,8 @@
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
-      "bytes": 10193,
-      "sha256": "dab934f23161eca1e2dab361f5f6abc0b683d023ad832062a431d8bd2777ec48"
+      "bytes": 10348,
+      "sha256": "9f9dcae709cfad5fb4c8b2bdfd74ed83081b498f7fd81cc74cdee7b4c0d44e61"
     },
     {
       "path": ".mcp.json",
@@ -33,23 +33,23 @@
     },
     {
       "path": "adapters/claude-code/README.md",
-      "bytes": 6950,
-      "sha256": "7191dc00e6f6c34346bc3202193f88c127b5c58b052b1ce37191ffc79a258d6e"
+      "bytes": 7457,
+      "sha256": "a9e097e647ff7e872fc199e9c321c6add9a0c46d1675eed0182d04113cbbf7ab"
     },
     {
       "path": "adapters/claude-code/skills/add-to-project/SKILL.md",
-      "bytes": 5515,
-      "sha256": "782ad4009d3714ec3a99e0045382afad391e514f73165b9459369de661e66d67"
+      "bytes": 5497,
+      "sha256": "aa1fc4f1bbbbb8799b682f044205eee99c00e29e4f4b6f0280896f4d5eb23835"
     },
     {
       "path": "adapters/claude-code/skills/fix-from-feedback/SKILL.md",
-      "bytes": 8024,
-      "sha256": "50f8dfd4a4f1b4316968c9d7e474ca010c782c1c29d1bba5ddd7e5d623e14d86"
+      "bytes": 7668,
+      "sha256": "2e4b459a29cc4191ebdcbd50baf5953551340471c8c0fc5fe3ef207d8a0fc39c"
     },
     {
       "path": "adapters/claude-code/skills/review-round/SKILL.md",
-      "bytes": 1996,
-      "sha256": "66e63d7be86dfc1ec8e2825aa75463aa9f9168c4e2e68c50e52aa4a435636222"
+      "bytes": 1980,
+      "sha256": "b45b2f3173e8b84a7846e42e29972e46b69243f7fba75e33bf2264310c657627"
     },
     {
       "path": "assets/icon.png",
@@ -58,13 +58,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 5186,
-      "sha256": "f104f20811743095c69e0425816c962880f2d631bfbea1f74c4723560d342bbb"
+      "bytes": 5795,
+      "sha256": "98dd58197b1dcca635819ee1c1d23c8a8c8ffbb56478a7f28008cb1fb084b620"
     },
     {
       "path": "contract/agent-guide.md",
-      "bytes": 16358,
-      "sha256": "89e2fde0ea6c55aab59d0da31ded1cdf13d5538579eb15776b11a6f5c3cc82e5"
+      "bytes": 16365,
+      "sha256": "09ca3959019e1d78f96d42dc17aedfa0a30af35b7c8242858879a8525208577b"
     },
     {
       "path": "contract/knowledge/en/address_modes.md",
@@ -73,8 +73,8 @@
     },
     {
       "path": "contract/knowledge/en/agent_workflow.md",
-      "bytes": 2295,
-      "sha256": "96e3ed1ce27b532921db7ba44efc0e86a387ebfe57ed02c537ffdfbfbac02418"
+      "bytes": 2485,
+      "sha256": "09fc26188744347e87ca322cea44c35892aa522f3cf7357bdcabf4b40b665bb5"
     },
     {
       "path": "contract/knowledge/en/how_it_works.md",
@@ -93,8 +93,8 @@
     },
     {
       "path": "contract/knowledge/en/privacy.md",
-      "bytes": 1820,
-      "sha256": "1c6a0079bc96a4bc0d34bb7dbfbe5a96839f6fd1913b9c8cb77b0129d1215cd8"
+      "bytes": 2356,
+      "sha256": "8d0756e07529f3979f97fa5c46216a8fe974d4cbe9684b1ccf9bfda8a5e0fd8a"
     },
     {
       "path": "contract/knowledge/en/review_rounds.md",
@@ -118,23 +118,23 @@
     },
     {
       "path": "contract/knowledge/index.json",
-      "bytes": 5888,
-      "sha256": "80e9efc0cd2e88abeb65eb8755e5129d216b05253478ff23acc7d0677064b048"
+      "bytes": 5933,
+      "sha256": "410eca4e2d1cb06b60900454102640a0405cebbc48d6da2c2c49ed1c974ef413"
     },
     {
       "path": "contract/skills/manifest.json",
-      "bytes": 2473,
-      "sha256": "ebdd5f97b0354a94501aa71b9f69c5151daed3e59627d641ecc3004f33e72103"
+      "bytes": 1995,
+      "sha256": "6160fb2285f67fcaa53001666d54f6c1343d12989e2f5674db7e488e76b062de"
     },
     {
       "path": "contract/source.json",
       "bytes": 3128,
-      "sha256": "a52f91b989a80d4be9c4a153392460b19c3ef2050c0cf2d3c7768149cb018347"
+      "sha256": "678e06a8231a5acd45262978d4f57978e8fa16c308b761f699a0693982a18f4b"
     },
     {
       "path": "contract/voicedot-mcp-contract.json",
-      "bytes": 97089,
-      "sha256": "876a9fb006101eeebab7dd72b6cbe448c8013c360088abec5dd5e828f85ac081"
+      "bytes": 97087,
+      "sha256": "8e49e6f82a8fb0e92e8fd00859782d8677a50c32a4dc41209807fac018a39d4d"
     },
     {
       "path": "LICENSE",
@@ -148,28 +148,28 @@
     },
     {
       "path": "plugin.json",
-      "bytes": 10320,
-      "sha256": "00d5068595185ee54adfe5421a88a10c2ac9b9229f0dd21c020101932b75b1e4"
+      "bytes": 10475,
+      "sha256": "0a7510180be770ba6b145b531645de2f7d216de685670058b3ada293d885521c"
     },
     {
       "path": "README.md",
-      "bytes": 9209,
-      "sha256": "c1885d8527ffe26b31673b2ba1081a2aca7baab7885cf52a12c41fc3f1d90592"
+      "bytes": 9579,
+      "sha256": "ea800b98dc2dcb6e6f07563f81748c8671d0e874cbe50ae5fa4e93a606dc5ce4"
     },
     {
       "path": "skills/add-to-project/SKILL.md",
-      "bytes": 5515,
-      "sha256": "782ad4009d3714ec3a99e0045382afad391e514f73165b9459369de661e66d67"
+      "bytes": 5497,
+      "sha256": "aa1fc4f1bbbbb8799b682f044205eee99c00e29e4f4b6f0280896f4d5eb23835"
     },
     {
       "path": "skills/fix-from-feedback/SKILL.md",
-      "bytes": 8024,
-      "sha256": "50f8dfd4a4f1b4316968c9d7e474ca010c782c1c29d1bba5ddd7e5d623e14d86"
+      "bytes": 7668,
+      "sha256": "2e4b459a29cc4191ebdcbd50baf5953551340471c8c0fc5fe3ef207d8a0fc39c"
     },
     {
       "path": "skills/review-round/SKILL.md",
-      "bytes": 1996,
-      "sha256": "66e63d7be86dfc1ec8e2825aa75463aa9f9168c4e2e68c50e52aa4a435636222"
+      "bytes": 1980,
+      "sha256": "b45b2f3173e8b84a7846e42e29972e46b69243f7fba75e33bf2264310c657627"
     }
   ]
 }

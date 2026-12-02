@@ -5,13 +5,13 @@
       "uri": "skill://voicedot/add-to-project/SKILL.md",
       "frontmatter": {
         "name": "add-to-project",
-        "description": "Add Voicedot, the website feedback widget, to this project or site and confirm it really works. Use when the person says \"Dodaj Voicedot do tego projektu\", \"Dodaj Voicedot do tej strony\", \"Add Voicedot to this project\", \"install the Voicedot widget\" or asks to connect a folder or website to Voicedot."
+        "description": "Add Voicedot, the website feedback widget, to this project or site and confirm it really works. Use when the person asks to add Voicedot to a project, install the widget or connect a folder or website, in any language."
       },
       "resources": [
         {
           "uri": "skill://voicedot/add-to-project/SKILL.md",
-          "digest": "sha256:782ad4009d3714ec3a99e0045382afad391e514f73165b9459369de661e66d67",
-          "size": 5515
+          "digest": "sha256:aa1fc4f1bbbbb8799b682f044205eee99c00e29e4f4b6f0280896f4d5eb23835",
+          "size": 5497
         }
       ]
     },
@@ -19,13 +19,13 @@
       "uri": "skill://voicedot/fix-from-feedback/SKILL.md",
       "frontmatter": {
         "name": "fix-from-feedback",
-        "description": "Work through Voicedot feedback (notes and pins people left on a website) in analysis, waiting for notes or, when the person switches it on, automatic fixing. Use when the person says \"Przeanalizuj nowe uwagi\", \"Pomóż mi poprawić stronę według tych uwag\", \"Help me fix the site based on this feedback\", \"Poprawiaj uwagi z podglądu przez godzinę\", asks to wait for their next note (\"Czekaj na moją następną uwagę w tym projekcie\", \"Wait for my next note\", which is waiting, never an edit by itself), says \"stop\" or \"przejdź do analizy\", or asks to close a Voicedot pin (\"zamknij pinezkę\")."
+        "description": "Work through Voicedot feedback in analysis, waiting or explicitly authorized automatic fixing. Use when the person asks to analyze notes, help fix the site, fix preview notes for a limited time, wait for the next note, stop, return to analysis or close a pin, in any language. Asking to wait is never permission to edit."
       },
       "resources": [
         {
           "uri": "skill://voicedot/fix-from-feedback/SKILL.md",
-          "digest": "sha256:50f8dfd4a4f1b4316968c9d7e474ca010c782c1c29d1bba5ddd7e5d623e14d86",
-          "size": 8024
+          "digest": "sha256:2e4b459a29cc4191ebdcbd50baf5953551340471c8c0fc5fe3ef207d8a0fc39c",
+          "size": 7668
         }
       ]
     },
@@ -33,13 +33,13 @@
       "uri": "skill://voicedot/review-round/SKILL.md",
       "frontmatter": {
         "name": "review-round",
-        "description": "Prepare a Voicedot review round so the team can check shipped fixes item by item. Use when the person says \"Przygotuj rundę do sprawdzenia\", \"Przygotuj rundę poprawek do sprawdzenia\", \"Prepare a review round\", \"send the fixes for review\" or asks for a checklist of fixes to verify in Voicedot."
+        "description": "Prepare a Voicedot review round so the team can check shipped fixes item by item. Use when the person asks to prepare a review round, send fixes for review or create a checklist of fixes to verify, in any language."
       },
       "resources": [
         {
           "uri": "skill://voicedot/review-round/SKILL.md",
-          "digest": "sha256:66e63d7be86dfc1ec8e2825aa75463aa9f9168c4e2e68c50e52aa4a435636222",
-          "size": 1996
+          "digest": "sha256:b45b2f3173e8b84a7846e42e29972e46b69243f7fba75e33bf2264310c657627",
+          "size": 1980
         }
       ]
     }
