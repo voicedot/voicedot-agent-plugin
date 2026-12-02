@@ -42,7 +42,8 @@ confirmed reply) and `review-round` (a checklist for people to check fixes).
 Analysis is the default: the agent reads feedback from every active address of
 your authorized projects when you ask, each item marked as a working preview,
 your team or client, or a live-site visitor, and gives a
-numbered proposal; it changes code only for the items you name. Waiting for new
+numbered proposal; in analysis it changes code only for the items you name (the
+first-note fix you approve during setup is a separate, explicit choice). Waiting for new
 notes, or fixing them as they arrive, runs only in a work session you start in a
 plain sentence, in a client with MCP tasks or with the Voicedot program; a new
 conversation starts in analysis again. Without the session tools the agent reads
@@ -71,8 +72,12 @@ through the connection that started it.
 Read authorized pinned feedback, transcribed voice comments, page context,
 conversation replies, team notes and human review decisions. Each item names its
 source: a working preview (Direct), the team or a client (Team) or a visitor of
-the live site (Public). A reply to a Public visitor is sent only when the person
-clicks Send in the Voicedot panel after reviewing the exact text.
+the live site (Public). Author labels can include a partially masked email
+address. `get_profile` returns your connected account's own identifier, name if
+set and full email address. A read records which messages it returned, so
+Voicedot can show that your AI has read a note; analysis edits no code, page
+content or statuses and sends no reply. A reply to a Public visitor is sent only
+when the person clicks Send in the Voicedot panel after reviewing the exact text.
 
 With the appropriate separately granted permissions, Claude can also set up
 projects and website addresses, retrieve widget installation instructions,
@@ -97,7 +102,8 @@ When you use the connected tools, requests to Voicedot include your OAuth
 authorization, tool arguments such as project and thread identifiers, search
 terms, website addresses and any reply or review text you approve. Results sent
 back to Claude can include feedback transcripts, saved-page context, discussion
-history, team notes and review decisions. Voicedot processes the requests on its
+history, team notes, review decisions and your connected account's identifier,
+name and email address; never passwords or sign-in tokens. Voicedot processes the requests on its
 own service; Claude receives the returned content as part of the conversation.
 Do not submit content you are not authorized to share.
 

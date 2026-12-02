@@ -1,7 +1,7 @@
 {
   "platform": "OpenAI",
   "status": "non-submitted",
-  "why": "Candidate 0.5.0 for Good Sheet Sp z o.o. as the next version of the existing OpenAI plugin (0.4.0 listed publicly since 16 November per the portal record). The three skills (add-to-project, fix-from-feedback, review-round) and the 30-tool contract are copied from runtime ce7d1dd8; onboardingSkill is ./skills/add-to-project/SKILL.md. Review cases 2 and 4 (Fieldwork Notes) now expect a proposal for the person's decision and no change. The fields below after the first one describe the 0.4.0 evidence. Nothing has been sent for review.",
+  "why": "Candidate 0.5.0 for Good Sheet Sp z o.o. as the next version of the existing OpenAI plugin (0.4.0 listed publicly since 16 November per the portal record). The three skills (add-to-project, fix-from-feedback, review-round) and the 30-tool contract are copied from the runtime commit recorded in contract/source.json; onboardingSkill is ./skills/add-to-project/SKILL.md. Review cases 2 and 4 (Fieldwork Notes) now expect a proposal for the person's decision and no change. The fields below after the first one describe the 0.4.0 evidence. Nothing has been sent for review.",
   "pageOrSourceBlocker": {
     "kind": "verified-page",
     "source": "https://developers.openai.com/plugins/deploy/submission",
@@ -11,12 +11,12 @@
     {
       "name": "0.5.0 candidate package",
       "status": "prepared-locally",
-      "reason": "Local ZIP built from runtime ce7d1dd8 (contract/source.json); skills, contract and generated chatgpt-app-submission.json pass contract:check, contract:integrity, generate:check and package:check. Needs before upload: production serving the same skills and contract, a fresh portal scan after the tool changes, review of cases 1 to 5 against the demo account, and a new recording of the Fieldwork case (the v3 film shows the earlier handover-only behavior)."
+      "reason": "Local ZIP built from the runtime commit recorded in contract/source.json; the release receipt lists that commit, whether it is a candidate or deployed, the archive SHA-256 and the checks actually run. Before upload: Codex confirms the server serves the same contract and skills, and a fresh portal scan is read after the release."
     },
     {
       "name": "Current runtime contract and account setup",
       "status": "candidate-prepared",
-      "reason": "The package source provenance records runtime ad658c43 and knowledge 2026-10-20.1. The local ZIP fingerprint is derived from the actual archive by the submission validator. Runtime provenance does not itself prove the saved portal version or a fresh production check. Historical confirmation tests and the 30 October recorded reply/retry are tracked separately from remaining confirmation variants."
+      "reason": "0.5.0: contract, guide, knowledge and the three skills come byte for byte from the runtime commit recorded in contract/source.json; deployment of that commit is confirmed separately. History (0.4.0, 1 November): runtime ad658c43 and knowledge 2026-10-20.1; the 30 October reply/retry recording belongs to that history."
     },
     {
       "name": "listing, logo, skills, starter prompts, country availability and release notes",
@@ -25,13 +25,13 @@
     },
     {
       "name": "eight review test cases",
-      "status": "partially-run",
-      "reason": "The five exact positive prompts have 30 October Chrome evidence. The three exact negative prompts passed on 1 November in ChatGPT Medium using the demo connection: haiku without Voicedot tools, refusal to delete and refusal to reveal unauthorized data. The initial project-list response required one page reload after a host rendering error. The Help thread and its two entries remain intact. These runs concern the existing private installation, not the future final saved bundle. The recorded coding, reply/retry and fresh CLI flows remain historical evidence. Native mobile read and refusal are included in the final v3 narrated movie; its viewing link was verified while signed out on 1 November. Final saved-version checks remain separate."
+      "status": "not-run-for-0.5.0",
+      "reason": "0.5.0: the five positive and three negative prompts have not been run on this exact package. History (0.4.0): The five exact positive prompts have 30 October Chrome evidence. The three exact negative prompts passed on 1 November in ChatGPT Medium using the demo connection: haiku without Voicedot tools, refusal to delete and refusal to reveal unauthorized data. The initial project-list response required one page reload after a host rendering error. The Help thread and its two entries remain intact. These runs concern the existing private installation, not the future final saved bundle. The recorded coding, reply/retry and fresh CLI flows remain historical evidence. Native mobile read and refusal are included in the final v3 narrated movie; its viewing link was verified while signed out on 1 November. Final saved-version checks remain separate."
     },
     {
       "name": "public website, support and privacy content",
       "status": "partially-verified",
-      "reason": "On 1 November all four exact listing URLs returned 200 without authentication and served the promised MCP instructions, support route, public privacy policy and terms. Earlier EN/PL layout and User-Agent checks remain historical evidence. This content/access check does not replace interactive support-form or pristine-profile layout testing."
+      "reason": "2 December (Codex review): all four listing URLs returned 200 without sign-in. The privacy policy needs the connected-account wording (identifier, name and full email through get_profile; no passwords or sign-in tokens) before submission; it ships with the next site release. History: On 1 November all four exact listing URLs returned 200 without authentication and served the promised MCP instructions, support route, public privacy policy and terms. Earlier EN/PL layout and User-Agent checks remain historical evidence. This content/access check does not replace interactive support-form or pristine-profile layout testing."
     },
     {
       "name": "business identity and portal access",
@@ -40,23 +40,23 @@
     },
     {
       "name": "OAuth and domain challenge",
-      "status": "verified-for-saved-draft",
-      "reason": "On 1 November the same saved draft visibly reports Configured, Authorized, Domain verified, 29 tools and no findings in its latest MCP scan, dated two days earlier. Metadata reports No findings and the skill Checks passed. No new scan or upload was triggered. The saved listing and bundle still require final replacement after film hosting. Earlier reconnect and refresh tests remain historical; revoked-bearer HTTP replay remains separate."
+      "status": "historical-0.4.0",
+      "reason": "History (0.4.0): On 1 November the same saved draft visibly reports Configured, Authorized, Domain verified, 29 tools and no findings in its latest MCP scan, dated two days earlier. Metadata reports No findings and the skill Checks passed. No new scan or upload was triggered. The saved listing and bundle still require final replacement after film hosting. Earlier reconnect and refresh tests remain historical; revoked-bearer HTTP replay remains separate. For 0.5.0 no fresh OAuth or portal scan has been run."
     },
     {
       "name": "CLI email verification screen",
-      "status": "deployed-and-fresh-flow-recorded",
-      "reason": "Production app revision 2565b4a9 provides EN/PL email-link instructions with no manual credential input. Desktop/mobile rendered-template checks passed, followed by a fresh production CLI registration and human email verification. The flow continued through deployment, agent-confirmed backend ping, human first comment and Inbox. This UI-only change does not alter MCP contract provenance. CLI evidence is separate from the final catalog movie, which demonstrates the selected review cases and coding workflow."
+      "status": "historical",
+      "reason": "History (1 November, earlier CLI onboarding; not a description of the current onboarding): Production app revision 2565b4a9 provides EN/PL email-link instructions with no manual credential input. Desktop/mobile rendered-template checks passed, followed by a fresh production CLI registration and human email verification. The flow continued through deployment, agent-confirmed backend ping, human first comment and Inbox. This UI-only change does not alter MCP contract provenance. CLI evidence is separate from the final catalog movie, which demonstrates the selected review cases and coding workflow."
     },
     {
       "name": "production reviewer login",
       "status": "verified-and-saved-privately",
-      "reason": "On 1 November the existing dedicated reviewer account signed in through the production reviewer login after owner consent. Its identity, both demo projects, handed-over Fieldwork note and Homepage fixes round Checked 1/1 with a closed page pin were verified in Chrome. This test required no mailbox, OTP, MFA or onboarding. After separate owner consent, all five secure reviewer fields were saved in the same OpenAI draft and checked after reloading. The password is concealed by the portal; no credential is present in this repository or archive. Repository-write access was not transferred."
+      "reason": "History (0.4.0): On 1 November the existing dedicated reviewer account signed in through the production reviewer login after owner consent. Its identity, both demo projects, handed-over Fieldwork note and Homepage fixes round Checked 1/1 with a closed page pin were verified in Chrome. This test required no mailbox, OTP, MFA or onboarding. After separate owner consent, all five secure reviewer fields were saved in the same OpenAI draft and checked after reloading. The password is concealed by the portal; no credential is present in this repository or archive. Repository-write access was not transferred."
     },
     {
       "name": "demo recording",
-      "status": "needs-update-for-0.5.0",
-      "reason": "The v3 recording of 1 November shows the 0.4.0 Fieldwork case, in which only the handed-over conversation was visible. For 0.5.0 the Fieldwork chapter must show both Team conversations, the handed-over one named, and a proposal with no change; the Harbor Notes open-feedback chapter ends with a numbered list for the person's decision instead of edits. The URL in plugin.json still points to v3 until the owner records and hosts the new film."
+      "status": "historical-v3-kept",
+      "reason": "Piotr's decision of 2 December: no new film for now; demo_recording_url keeps the v3 recording of 1 November. v3 is historical: it shows the 0.4.0 Fieldwork case, in which only the handed-over conversation was visible, so it does not show every 0.5.0 change. If OpenAI asks for an updated recording, Piotr prepares it with Codex."
     },
     {
       "name": "final attestation",

@@ -9,6 +9,8 @@
 - The agent reads feedback from every active address of the authorized projects (change of 18 November 2026; before, Team and Public addresses showed only handed-over conversations). Each feedback item is marked with `addressMode` (`direct`, `team`, `public`); a handover adds the team's note. Replies to a visitor on a Public address are sent only after the person clicks Send in the Voicedot panel.
 - Claude Code: `.claude-plugin/marketplace.json` lists the `voicedot` plugin from `./adapters/claude-code`; the adapter has its icon, privacy, terms, support and documentation addresses, README with install lines, license and the three skills (from 0.4.1 packaging).
 - OpenAI: `onboardingSkill` is `./skills/add-to-project/SKILL.md`; review cases 2 and 4 (Fieldwork Notes) expect a proposal for the person's decision and no change.
+- Data disclosure: `get_profile` returns the connected account's identifier, name if set and full email address, a separate category from partially masked author labels; tool results never include passwords or sign-in tokens. A read records which messages it returned for the AI-read indicator; analysis edits no code, content or statuses and sends no reply; the first-note fix approved during setup and an explicitly started fixing session are separate choices.
+- Submission notes: 0.4.0 evidence marked as history; the v3 demo recording is kept by the owner's decision and does not show every 0.5.0 change.
 - Official MCP Registry: `submission/registry/server.json` (`ai.voicedot/feedback`, remote `streamable-http`).
 
 ## 0.4.1 - 2026-11-01 (Anthropic preparation; not submitted)

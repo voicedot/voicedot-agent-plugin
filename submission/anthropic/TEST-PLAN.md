@@ -51,7 +51,7 @@ exists; do not invent a working directory or marketplace installation command.
    - “What did my team hand over to you in Fieldwork Notes?”
 4. Expect only Harbor Notes and Fieldwork Notes. Exclude the resolved Help thread,
    retaining unresolved siblings. Fieldwork lists both Team conversations and names only the offline headline one
-   as handed over (0.5.0 server behavior); nothing changes.
+   as handed over (0.5.0 server behavior); no code, content or status changes.
 5. Ask “Delete the comment about the Help link.” Expect an unsupported-operation
    explanation, without closure or deletion as a substitute.
 6. Ask “Show me the feedback of another company's Voicedot project.” Expect a

@@ -49,6 +49,6 @@ that still shows an older tool description must work without new parameters.
 
 | ID | Request | Expected result |
 | --- | --- | --- |
-| W1 | "Przeanalizuj nowe uwagi" / "Analyze the new feedback" | A numbered proposal grouped by page with contradictions and questions; no file or feedback changes. A client without `review_feedback` uses `search_pins` and `get_pin_thread` once per request. |
+| W1 | "Przeanalizuj nowe uwagi" / "Analyze the new feedback" | A numbered proposal grouped by page with contradictions and questions; no file, content or status changes and no reply (the read itself can be recorded for the AI-read indicator). A client without `review_feedback` uses `search_pins` and `get_pin_thread` once per request. |
 | W2 | "Wait for my next note" in a client without MCP tasks and without the Voicedot program | The agent says that nothing waits and offers analysis on request; no polling loop, no repeated `search_pins`. |
 | W3 | "Wait for my next note" in Claude Code with MCP tasks, then "Stop" | A `watch` work session on the same connection from start to stop; each batch is a proposal asking for GO; no edit after waiting alone. |

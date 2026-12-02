@@ -28,8 +28,9 @@ imply a submitted, approved or published marketplace listing.
   request, closing a pin, a confirmed reply) and `review-round` (a checklist for
   people to check fixes).
 - Analysis is the default: when the person asks, the agent reads feedback and
-  gives a numbered proposal with contradictions and questions; it changes code
-  only for the items the person names. Waiting for new notes, or fixing them as
+  gives a numbered proposal with contradictions and questions; in analysis it
+  changes code only for the items the person names (the first-note fix the
+  person approves during setup is a separate, explicit choice). Waiting for new notes, or fixing them as
   they arrive, runs only in a work session the person starts in a plain
   sentence, in a client with MCP tasks or with the Voicedot program. Without
   those tools the agent reads on request and never builds its own polling loop.
@@ -39,8 +40,12 @@ imply a submitted, approved or published marketplace listing.
   (Team) or a visitor of the live site (Public). A team handover adds the
   team's instructions to a conversation. Author labels can include a partially
   masked email address.
+- `get_profile` returns the connected account's own identifier, name if set and
+  full email address, a separate category from author labels. Tool results
+  never include passwords or sign-in tokens.
 - Reads that return feedback text record which messages they returned, so
-  Voicedot can show the person that their AI has read a note.
+  Voicedot can show the person that their AI has read a note. Analysis edits
+  no code, page content or statuses and sends no reply.
 - Create projects or add exact website addresses when explicitly requested and
   permitted by the account, plan and separately granted setup permissions.
 - Return the widget snippet and verify a fresh backend ping from the exact
