@@ -10,8 +10,8 @@
       "resources": [
         {
           "uri": "skill://voicedot/add-to-project/SKILL.md",
-          "digest": "sha256:aa1fc4f1bbbbb8799b682f044205eee99c00e29e4f4b6f0280896f4d5eb23835",
-          "size": 5497
+          "digest": "sha256:f4f5c08792ff101ae169a07b5441f9cab23de424ad94c1cc44896118dcbe5c42",
+          "size": 8185
         }
       ]
     },

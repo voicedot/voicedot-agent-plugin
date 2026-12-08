@@ -1,12 +1,12 @@
 {
   "repository": "https://github.com/piotrsynowiec/voicedot",
-  "commit": "d223d3be55810cb5aa2eb8676b703df9c8edcad0",
+  "commit": "ae72b2707e080587b1f82a3d328776a1614c6bc0",
   "path": "integrations/mcp/contract/voicedot-mcp-contract.json",
-  "sha256": "8e49e6f82a8fb0e92e8fd00859782d8677a50c32a4dc41209807fac018a39d4d",
+  "sha256": "4999ad9fb1a77314c62c1ec1dfaa7c05bab87047ed6c6d459ead460c458391a6",
   "toolCount": 30,
   "guide": {
-    "bytes": 16365,
-    "sha256": "09ca3959019e1d78f96d42dc17aedfa0a30af35b7c8242858879a8525208577b",
+    "bytes": 16381,
+    "sha256": "5c2b2712b83cbc60c54b8ca7f998d87198cec7807246f90d16353ed3dd9867cd",
     "uri": "voicedot://guide"
   },
   "knowledge": {
@@ -85,7 +85,7 @@
   "skills": {
     "path": "integrations/mcp/skills/manifest.json",
     "bytes": 1995,
-    "sha256": "6160fb2285f67fcaa53001666d54f6c1343d12989e2f5674db7e488e76b062de",
+    "sha256": "63acd08255798d684daddcd05fecd045ed7c1a6520924aeb0444b72c59d8a3af",
     "names": [
       "add-to-project",
       "fix-from-feedback",

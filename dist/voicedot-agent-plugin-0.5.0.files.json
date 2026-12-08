@@ -38,8 +38,8 @@
     },
     {
       "path": "adapters/claude-code/skills/add-to-project/SKILL.md",
-      "bytes": 5497,
-      "sha256": "aa1fc4f1bbbbb8799b682f044205eee99c00e29e4f4b6f0280896f4d5eb23835"
+      "bytes": 8185,
+      "sha256": "f4f5c08792ff101ae169a07b5441f9cab23de424ad94c1cc44896118dcbe5c42"
     },
     {
       "path": "adapters/claude-code/skills/fix-from-feedback/SKILL.md",
@@ -63,8 +63,8 @@
     },
     {
       "path": "contract/agent-guide.md",
-      "bytes": 16365,
-      "sha256": "09ca3959019e1d78f96d42dc17aedfa0a30af35b7c8242858879a8525208577b"
+      "bytes": 16381,
+      "sha256": "5c2b2712b83cbc60c54b8ca7f998d87198cec7807246f90d16353ed3dd9867cd"
     },
     {
       "path": "contract/knowledge/en/address_modes.md",
@@ -124,17 +124,17 @@
     {
       "path": "contract/skills/manifest.json",
       "bytes": 1995,
-      "sha256": "6160fb2285f67fcaa53001666d54f6c1343d12989e2f5674db7e488e76b062de"
+      "sha256": "63acd08255798d684daddcd05fecd045ed7c1a6520924aeb0444b72c59d8a3af"
     },
     {
       "path": "contract/source.json",
       "bytes": 3128,
-      "sha256": "678e06a8231a5acd45262978d4f57978e8fa16c308b761f699a0693982a18f4b"
+      "sha256": "b84916274d19902d896c7eeb64ac0d8d991efae8fd22446bf74eaec3203ca973"
     },
     {
       "path": "contract/voicedot-mcp-contract.json",
-      "bytes": 97087,
-      "sha256": "8e49e6f82a8fb0e92e8fd00859782d8677a50c32a4dc41209807fac018a39d4d"
+      "bytes": 97094,
+      "sha256": "4999ad9fb1a77314c62c1ec1dfaa7c05bab87047ed6c6d459ead460c458391a6"
     },
     {
       "path": "LICENSE",
@@ -158,8 +158,8 @@
     },
     {
       "path": "skills/add-to-project/SKILL.md",
-      "bytes": 5497,
-      "sha256": "aa1fc4f1bbbbb8799b682f044205eee99c00e29e4f4b6f0280896f4d5eb23835"
+      "bytes": 8185,
+      "sha256": "f4f5c08792ff101ae169a07b5441f9cab23de424ad94c1cc44896118dcbe5c42"
     },
     {
       "path": "skills/fix-from-feedback/SKILL.md",
