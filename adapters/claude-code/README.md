@@ -74,9 +74,10 @@ conversation replies, team notes and human review decisions. Each item names its
 source: a working preview (Direct), the team or a client (Team) or a visitor of
 the live site (Public). Author labels can include a partially masked email
 address. `get_profile` returns your connected account's own identifier, name if
-set and full email address. A read records which messages it returned, so
-Voicedot can show that your AI has read a note; analysis edits no code, page
-content or statuses and sends no reply. A reply to a Public visitor is sent only
+set and full email address. Feedback reads can audit returned conversation and
+message identifiers and update delivery/read indicators. Analysis edits no code
+or page content, resolves no feedback, closes no pins, makes no review decision
+and sends no reply. A reply to a Public visitor is sent only
 when the person clicks Send in the Voicedot panel after reviewing the exact text.
 
 With the appropriate separately granted permissions, Claude can also set up

@@ -2,7 +2,7 @@
 
 These are proposed English answers for the current plugin-bundle form, based on
 the package and the public policy inspected on 1 November 2026, updated on
-2 December 2026 for 0.5.0. They have not
+8 December 2026 for 0.5.0. They have not
 been entered into a portal or accepted as legal attestations. Match each answer
 to the actual current question; do not treat this file as an API schema.
 
@@ -17,9 +17,9 @@ controls and do not expose raw visitor contact records, original audio files or
 unrestricted snapshot HTML. `get_profile` returns the connected account's own
 identifier, name if set and full email address (only the account that granted
 the connection); author labels of feedback are a separate category and can
-include a partially masked email address. Tool results never include passwords
-or sign-in tokens. A read records which messages it returned, so the dashboard
-can show that the user's AI has read a note. The plugin bundle has no independent database; the
+include a partially masked email address. Those account fields include no
+passwords or sign-in tokens. Feedback reads can audit returned conversation and
+message identifiers and update delivery/read indicators in the dashboard. The plugin bundle has no independent database; the
 Voicedot service stores account, project and feedback data under its privacy
 policy. Claude also processes the content returned in the conversation under
 Anthropic's applicable terms.

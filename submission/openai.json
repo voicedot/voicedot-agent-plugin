@@ -1,7 +1,7 @@
 {
   "platform": "OpenAI",
   "status": "non-submitted",
-  "why": "Candidate 0.5.0 for Good Sheet Sp z o.o. as the next version of the existing OpenAI plugin (0.4.0 listed publicly since 16 November per the portal record). The three skills (add-to-project, fix-from-feedback, review-round) and the 30-tool contract are copied from the runtime commit recorded in contract/source.json; onboardingSkill is ./skills/add-to-project/SKILL.md. Review cases 2 and 4 (Fieldwork Notes) now expect a proposal for the person's decision and no change. The fields below after the first one describe the 0.4.0 evidence. Nothing has been sent for review.",
+  "why": "Candidate 0.5.0 for Good Sheet Sp z o.o. as the next version of the existing OpenAI plugin (0.4.0 listed publicly since 16 November per the portal record). The three skills (add-to-project, fix-from-feedback, review-round) and the 30-tool contract are copied from the runtime commit recorded in contract/source.json; onboardingSkill is ./skills/add-to-project/SKILL.md. Review case 2 (Harbor Notes) and case 4 (Fieldwork Notes) now expect a proposal for the person's decision and no change. The fields below after the first one describe the 0.4.0 evidence. Nothing has been sent for review.",
   "pageOrSourceBlocker": {
     "kind": "verified-page",
     "source": "https://developers.openai.com/plugins/deploy/submission",
@@ -41,7 +41,7 @@
     {
       "name": "OAuth and domain challenge",
       "status": "verified-for-saved-draft",
-      "reason": "History (0.4.0): On 1 November the same saved draft visibly reports Configured, Authorized, Domain verified, 29 tools and no findings in its latest MCP scan, dated two days earlier. Metadata reports No findings and the skill Checks passed. No new scan or upload was triggered. The saved listing and bundle still require final replacement after film hosting. Earlier reconnect and refresh tests remain historical; revoked-bearer HTTP replay remains separate. For 0.5.0 no fresh OAuth or portal scan has been run."
+      "reason": "History (0.4.0): On 1 November the same saved draft visibly reports Configured, Authorized, Domain verified, 29 tools and no findings in its latest MCP scan, dated two days earlier. Metadata reports No findings and the skill Checks passed. No new scan or upload was triggered. The saved listing and bundle still require final replacement with the accepted candidate. The historical v3 recording is retained by the owner's decision. Earlier reconnect and refresh tests remain historical; revoked-bearer HTTP replay remains separate. For 0.5.0 no fresh OAuth or portal scan has been run."
     },
     {
       "name": "CLI email verification screen",
@@ -86,9 +86,9 @@
   ],
   "result": {
     "status": "blocked",
-    "claim": "No review submission. 0.5.0 is a local candidate; the 0.4.0 evidence below stays history. A new recording of the changed cases, a portal rescan of the current tools, a final ZIP from the production runtime revision and owner attestations remain. Do not infer portal readiness from package validation."
+    "claim": "No review submission. 0.5.0 is a local candidate; the 0.4.0 evidence below stays history. A portal rescan of the current tools, a final ZIP from the accepted production runtime revision, current client checks and owner attestations remain. The existing v3 recording stays; a new recording is conditional on a later owner decision or an observed portal request. Package validation does not establish portal readiness."
   },
-  "recovery": "Complete remaining evidence and human actions, add and verify the recording, rebuild and inspect the final ZIP, replace the same saved draft while preserving its identity and MCP binding, recheck portal findings, and obtain owner attestations. Submit only after Piotr explicitly says wyślij.",
+  "recovery": "Complete the remaining candidate checks and owner actions, rebuild and inspect the final ZIP, replace the same saved draft while preserving its identity and MCP binding, recheck portal findings, and obtain owner attestations. Keep the historical v3 recording unless an update is requested. Submit only after Piotr explicitly says wyślij.",
   "candidateVersion": "0.5.0",
-  "checkedOn": "2026-11-27"
+  "checkedOn": "2026-12-08"
 }

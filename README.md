@@ -41,11 +41,12 @@ imply a submitted, approved or published marketplace listing.
   team's instructions to a conversation. Author labels can include a partially
   masked email address.
 - `get_profile` returns the connected account's own identifier, name if set and
-  full email address, a separate category from author labels. Tool results
-  never include passwords or sign-in tokens.
-- Reads that return feedback text record which messages they returned, so
-  Voicedot can show the person that their AI has read a note. Analysis edits
-  no code, page content or statuses and sends no reply.
+  full email address, a separate category from author labels. Those account
+  fields include no passwords or sign-in tokens.
+- Feedback reads can audit returned conversation and message identifiers and
+  update delivery/read indicators in Voicedot. Analysis edits no code or page
+  content, resolves no feedback, closes no pins, makes no review decision and
+  sends no reply.
 - Create projects or add exact website addresses when explicitly requested and
   permitted by the account, plan and separately granted setup permissions.
 - Return the widget snippet and verify a fresh backend ping from the exact

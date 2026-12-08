@@ -1,12 +1,12 @@
 {
   "repository": "https://github.com/piotrsynowiec/voicedot",
-  "commit": "ae72b2707e080587b1f82a3d328776a1614c6bc0",
+  "commit": "cf9e8872c16fa672b4265776182e4cff3057a147",
   "path": "integrations/mcp/contract/voicedot-mcp-contract.json",
-  "sha256": "4999ad9fb1a77314c62c1ec1dfaa7c05bab87047ed6c6d459ead460c458391a6",
+  "sha256": "5038d773e713099f6ffd4f2521af27b44f9e86901e5090b5d48dd2de8f888c8f",
   "toolCount": 30,
   "guide": {
-    "bytes": 16381,
-    "sha256": "5c2b2712b83cbc60c54b8ca7f998d87198cec7807246f90d16353ed3dd9867cd",
+    "bytes": 16371,
+    "sha256": "47b56f45365437d4528aa96488448d3720243d47feca73262d49a01bb064a1f2",
     "uri": "voicedot://guide"
   },
   "knowledge": {
@@ -37,9 +37,9 @@
         "sha256": "c46e670308a66ad12d564efbf7420d2c26e4f7cb9a60e6a84a41e44df897cea2"
       },
       {
-        "bytes": 2356,
+        "bytes": 2488,
         "path": "integrations/mcp/knowledge/en/privacy.md",
-        "sha256": "8d0756e07529f3979f97fa5c46216a8fe974d4cbe9684b1ccf9bfda8a5e0fd8a"
+        "sha256": "e75e9637500a0e7c81da3b8f827bb64514f0a82c2312c54257ade6351518f361"
       },
       {
         "bytes": 1714,
@@ -64,10 +64,10 @@
       {
         "bytes": 5933,
         "path": "integrations/mcp/knowledge/index.json",
-        "sha256": "410eca4e2d1cb06b60900454102640a0405cebbc48d6da2c2c49ed1c974ef413"
+        "sha256": "89b99635904838ccf7c52a4321ffcfaccc734c391f60f3acf2f1763d704942f7"
       }
     ],
-    "sha256": "41c3039924398091bcd40155ad981831595384d8c2e801deda21e52448d7480c",
+    "sha256": "4c8ba0eac1bfe3d5182bc691aaaf4a57b52eceea02e8d10d02b309fe37f2bb53",
     "topics": [
       "overview",
       "how_it_works",
@@ -80,7 +80,7 @@
       "setup",
       "glossary"
     ],
-    "version": "2026-12-02.1"
+    "version": "2026-12-08.1"
   },
   "skills": {
     "path": "integrations/mcp/skills/manifest.json",
